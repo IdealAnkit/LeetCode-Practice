@@ -1,0 +1,5 @@
+# December 2025
+
+| Solved on | Daily question | Level |
+|---|---|---|
+| 28 Dec | [1351. Count Negative Numbers in a Sorted Matrix](https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/) | Easy |
