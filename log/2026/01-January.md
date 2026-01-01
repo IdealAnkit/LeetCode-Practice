@@ -33,3 +33,9 @@
 | 29 Jan | [2976. Minimum Cost to Convert String I](https://leetcode.com/problems/minimum-cost-to-convert-string-i/) | Medium |
 | 30 Jan | [2977. Minimum Cost to Convert String II](https://leetcode.com/problems/minimum-cost-to-convert-string-ii/) | Hard |
 | 31 Jan | [744. Find Smallest Letter Greater Than Target](https://leetcode.com/problems/find-smallest-letter-greater-than-target/) | Easy |
+
+## More submissions
+
+| Day | Submission | Level |
+|---|---|---|
+| 1 Jan | Repeat submission (2 of 2) | |
