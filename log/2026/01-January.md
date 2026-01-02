@@ -39,3 +39,4 @@
 | Day | Submission | Level |
 |---|---|---|
 | 1 Jan | Repeat submission (2 of 2) | |
+| 2 Jan | Repeat submission (2 of 2) | |
