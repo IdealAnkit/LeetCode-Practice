@@ -4,3 +4,4 @@
 |---|---|---|
 | 1 Jan | [66. Plus One](https://leetcode.com/problems/plus-one/) | Easy |
 | 2 Jan | [961. N-Repeated Element in Size 2N Array](https://leetcode.com/problems/n-repeated-element-in-size-2n-array/) | Easy |
+| 3 Jan | [1411. Number of Ways to Paint N × 3 Grid](https://leetcode.com/problems/number-of-ways-to-paint-n-3-grid/) | Hard |
