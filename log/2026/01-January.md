@@ -7,3 +7,4 @@
 | 3 Jan | [1411. Number of Ways to Paint N × 3 Grid](https://leetcode.com/problems/number-of-ways-to-paint-n-3-grid/) | Hard |
 | 4 Jan | [1390. Four Divisors](https://leetcode.com/problems/four-divisors/) | Medium |
 | 5 Jan | [1975. Maximum Matrix Sum](https://leetcode.com/problems/maximum-matrix-sum/) | Medium |
+| 6 Jan | [1161. Maximum Level Sum of a Binary Tree](https://leetcode.com/problems/maximum-level-sum-of-a-binary-tree/) | Medium |
