@@ -8,3 +8,4 @@
 | 4 Jan | [1390. Four Divisors](https://leetcode.com/problems/four-divisors/) | Medium |
 | 5 Jan | [1975. Maximum Matrix Sum](https://leetcode.com/problems/maximum-matrix-sum/) | Medium |
 | 6 Jan | [1161. Maximum Level Sum of a Binary Tree](https://leetcode.com/problems/maximum-level-sum-of-a-binary-tree/) | Medium |
+| 7 Jan | [1339. Maximum Product of Splitted Binary Tree](https://leetcode.com/problems/maximum-product-of-splitted-binary-tree/) | Medium |
