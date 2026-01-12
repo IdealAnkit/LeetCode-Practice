@@ -13,3 +13,4 @@
 | 9 Jan | [865. Smallest Subtree with all the Deepest Nodes](https://leetcode.com/problems/smallest-subtree-with-all-the-deepest-nodes/) | Medium |
 | 10 Jan | [712. Minimum ASCII Delete Sum for Two Strings](https://leetcode.com/problems/minimum-ascii-delete-sum-for-two-strings/) | Medium |
 | 11 Jan | [85. Maximal Rectangle](https://leetcode.com/problems/maximal-rectangle/) | Hard |
+| 12 Jan | [1266. Minimum Time Visiting All Points](https://leetcode.com/problems/minimum-time-visiting-all-points/) | Easy |
