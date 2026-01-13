@@ -14,3 +14,4 @@
 | 10 Jan | [712. Minimum ASCII Delete Sum for Two Strings](https://leetcode.com/problems/minimum-ascii-delete-sum-for-two-strings/) | Medium |
 | 11 Jan | [85. Maximal Rectangle](https://leetcode.com/problems/maximal-rectangle/) | Hard |
 | 12 Jan | [1266. Minimum Time Visiting All Points](https://leetcode.com/problems/minimum-time-visiting-all-points/) | Easy |
+| 13 Jan | [3453. Separate Squares I](https://leetcode.com/problems/separate-squares-i/) | Medium |
