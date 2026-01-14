@@ -15,3 +15,4 @@
 | 11 Jan | [85. Maximal Rectangle](https://leetcode.com/problems/maximal-rectangle/) | Hard |
 | 12 Jan | [1266. Minimum Time Visiting All Points](https://leetcode.com/problems/minimum-time-visiting-all-points/) | Easy |
 | 13 Jan | [3453. Separate Squares I](https://leetcode.com/problems/separate-squares-i/) | Medium |
+| 14 Jan | [3454. Separate Squares II](https://leetcode.com/problems/separate-squares-ii/) | Hard |
