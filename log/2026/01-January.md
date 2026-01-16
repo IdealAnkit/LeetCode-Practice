@@ -17,3 +17,4 @@
 | 13 Jan | [3453. Separate Squares I](https://leetcode.com/problems/separate-squares-i/) | Medium |
 | 14 Jan | [3454. Separate Squares II](https://leetcode.com/problems/separate-squares-ii/) | Hard |
 | 15 Jan | [2943. Maximize Area of Square Hole in Grid](https://leetcode.com/problems/maximize-area-of-square-hole-in-grid/) | Medium |
+| 16 Jan | [2975. Maximum Square Area by Removing Fences From a Field](https://leetcode.com/problems/maximum-square-area-by-removing-fences-from-a-field/) | Medium |
