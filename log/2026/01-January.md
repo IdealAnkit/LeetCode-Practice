@@ -20,3 +20,4 @@
 | 16 Jan | [2975. Maximum Square Area by Removing Fences From a Field](https://leetcode.com/problems/maximum-square-area-by-removing-fences-from-a-field/) | Medium |
 | 17 Jan | [3047. Find the Largest Area of Square Inside Two Rectangles](https://leetcode.com/problems/find-the-largest-area-of-square-inside-two-rectangles/) | Medium |
 | 18 Jan | [1895. Largest Magic Square](https://leetcode.com/problems/largest-magic-square/) | Medium |
+| 19 Jan | [1292. Maximum Side Length of a Square with Sum Less than or Equal to Threshold](https://leetcode.com/problems/maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold/) | Medium |
