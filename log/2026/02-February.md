@@ -8,3 +8,4 @@
 | 4 Feb | [3640. Trionic Array II](https://leetcode.com/problems/trionic-array-ii/) | Hard |
 | 5 Feb | [3379. Transformed Array](https://leetcode.com/problems/transformed-array/) | Easy |
 | 6 Feb | [3634. Minimum Removals to Balance Array](https://leetcode.com/problems/minimum-removals-to-balance-array/) | Medium |
+| 7 Feb | [1653. Minimum Deletions to Make String Balanced](https://leetcode.com/problems/minimum-deletions-to-make-string-balanced/) | Medium |
