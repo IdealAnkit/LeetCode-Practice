@@ -10,3 +10,4 @@
 | 6 Feb | [3634. Minimum Removals to Balance Array](https://leetcode.com/problems/minimum-removals-to-balance-array/) | Medium |
 | 7 Feb | [1653. Minimum Deletions to Make String Balanced](https://leetcode.com/problems/minimum-deletions-to-make-string-balanced/) | Medium |
 | 8 Feb | [110. Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | Easy |
+| 9 Feb | [1382. Balance a Binary Search Tree](https://leetcode.com/problems/balance-a-binary-search-tree/) | Medium |
