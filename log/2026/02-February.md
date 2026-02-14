@@ -15,3 +15,4 @@
 | 11 Feb | [3721. Longest Balanced Subarray II](https://leetcode.com/problems/longest-balanced-subarray-ii/) | Hard |
 | 12 Feb | [3713. Longest Balanced Substring I](https://leetcode.com/problems/longest-balanced-substring-i/) | Medium |
 | 13 Feb | [3714. Longest Balanced Substring II](https://leetcode.com/problems/longest-balanced-substring-ii/) | Medium |
+| 14 Feb | [799. Champagne Tower](https://leetcode.com/problems/champagne-tower/) | Medium |
