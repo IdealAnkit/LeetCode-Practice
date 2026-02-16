@@ -17,3 +17,4 @@
 | 13 Feb | [3714. Longest Balanced Substring II](https://leetcode.com/problems/longest-balanced-substring-ii/) | Medium |
 | 14 Feb | [799. Champagne Tower](https://leetcode.com/problems/champagne-tower/) | Medium |
 | 15 Feb | [67. Add Binary](https://leetcode.com/problems/add-binary/) | Easy |
+| 16 Feb | [190. Reverse Bits](https://leetcode.com/problems/reverse-bits/) | Easy |
