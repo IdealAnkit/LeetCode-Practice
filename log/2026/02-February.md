@@ -19,3 +19,4 @@
 | 15 Feb | [67. Add Binary](https://leetcode.com/problems/add-binary/) | Easy |
 | 16 Feb | [190. Reverse Bits](https://leetcode.com/problems/reverse-bits/) | Easy |
 | 17 Feb | [401. Binary Watch](https://leetcode.com/problems/binary-watch/) | Easy |
+| 18 Feb | [693. Binary Number with Alternating Bits](https://leetcode.com/problems/binary-number-with-alternating-bits/) | Easy |
