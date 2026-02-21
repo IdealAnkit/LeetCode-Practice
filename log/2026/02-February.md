@@ -22,3 +22,4 @@
 | 18 Feb | [693. Binary Number with Alternating Bits](https://leetcode.com/problems/binary-number-with-alternating-bits/) | Easy |
 | 19 Feb | [696. Count Binary Substrings](https://leetcode.com/problems/count-binary-substrings/) | Easy |
 | 20 Feb | [761. Special Binary String](https://leetcode.com/problems/special-binary-string/) | Hard |
+| 21 Feb | [762. Prime Number of Set Bits in Binary Representation](https://leetcode.com/problems/prime-number-of-set-bits-in-binary-representation/) | Easy |
