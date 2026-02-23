@@ -24,3 +24,4 @@
 | 20 Feb | [761. Special Binary String](https://leetcode.com/problems/special-binary-string/) | Hard |
 | 21 Feb | [762. Prime Number of Set Bits in Binary Representation](https://leetcode.com/problems/prime-number-of-set-bits-in-binary-representation/) | Easy |
 | 22 Feb | [868. Binary Gap](https://leetcode.com/problems/binary-gap/) | Easy |
+| 23 Feb | [1461. Check If a String Contains All Binary Codes of Size K](https://leetcode.com/problems/check-if-a-string-contains-all-binary-codes-of-size-k/) | Medium |
