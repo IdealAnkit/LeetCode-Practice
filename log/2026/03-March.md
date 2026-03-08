@@ -9,3 +9,4 @@
 | 5 Mar | [1758. Minimum Changes To Make Alternating Binary String](https://leetcode.com/problems/minimum-changes-to-make-alternating-binary-string/) | Easy |
 | 6 Mar | [1784. Check if Binary String Has at Most One Segment of Ones](https://leetcode.com/problems/check-if-binary-string-has-at-most-one-segment-of-ones/) | Easy |
 | 7 Mar | [1888. Minimum Number of Flips to Make the Binary String Alternating](https://leetcode.com/problems/minimum-number-of-flips-to-make-the-binary-string-alternating/) | Medium |
+| 8 Mar | [1980. Find Unique Binary String](https://leetcode.com/problems/find-unique-binary-string/) | Medium |
