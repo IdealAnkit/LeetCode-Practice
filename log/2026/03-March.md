@@ -16,3 +16,4 @@
 | 12 Mar | [3600. Maximize Spanning Tree Stability with Upgrades](https://leetcode.com/problems/maximize-spanning-tree-stability-with-upgrades/) | Hard |
 | 13 Mar | [3296. Minimum Number of Seconds to Make Mountain Height Zero](https://leetcode.com/problems/minimum-number-of-seconds-to-make-mountain-height-zero/) | Medium |
 | 14 Mar | [1415. The k-th Lexicographical String of All Happy Strings of Length n](https://leetcode.com/problems/the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/) | Medium |
+| 15 Mar | [1622. Fancy Sequence](https://leetcode.com/problems/fancy-sequence/) | Hard |
