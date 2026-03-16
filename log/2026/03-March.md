@@ -17,3 +17,4 @@
 | 13 Mar | [3296. Minimum Number of Seconds to Make Mountain Height Zero](https://leetcode.com/problems/minimum-number-of-seconds-to-make-mountain-height-zero/) | Medium |
 | 14 Mar | [1415. The k-th Lexicographical String of All Happy Strings of Length n](https://leetcode.com/problems/the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/) | Medium |
 | 15 Mar | [1622. Fancy Sequence](https://leetcode.com/problems/fancy-sequence/) | Hard |
+| 16 Mar | [1878. Get Biggest Three Rhombus Sums in a Grid](https://leetcode.com/problems/get-biggest-three-rhombus-sums-in-a-grid/) | Medium |
