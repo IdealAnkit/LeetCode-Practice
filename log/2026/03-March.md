@@ -19,3 +19,4 @@
 | 15 Mar | [1622. Fancy Sequence](https://leetcode.com/problems/fancy-sequence/) | Hard |
 | 16 Mar | [1878. Get Biggest Three Rhombus Sums in a Grid](https://leetcode.com/problems/get-biggest-three-rhombus-sums-in-a-grid/) | Medium |
 | 17 Mar | [1727. Largest Submatrix With Rearrangements](https://leetcode.com/problems/largest-submatrix-with-rearrangements/) | Medium |
+| 18 Mar | [3070. Count Submatrices with Top-Left Element and Sum Less Than k](https://leetcode.com/problems/count-submatrices-with-top-left-element-and-sum-less-than-k/) | Medium |
