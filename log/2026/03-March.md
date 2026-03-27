@@ -28,3 +28,4 @@
 | 24 Mar | [2906. Construct Product Matrix](https://leetcode.com/problems/construct-product-matrix/) | Medium |
 | 25 Mar | [3546. Equal Sum Grid Partition I](https://leetcode.com/problems/equal-sum-grid-partition-i/) | Medium |
 | 26 Mar | [3548. Equal Sum Grid Partition II](https://leetcode.com/problems/equal-sum-grid-partition-ii/) | Hard |
+| 27 Mar | [2946. Matrix Similarity After Cyclic Shifts](https://leetcode.com/problems/matrix-similarity-after-cyclic-shifts/) | Easy |
