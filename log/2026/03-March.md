@@ -32,3 +32,4 @@
 | 28 Mar | [2573. Find the String with LCP](https://leetcode.com/problems/find-the-string-with-lcp/) | Hard |
 | 29 Mar | [2839. Check if Strings Can be Made Equal With Operations I](https://leetcode.com/problems/check-if-strings-can-be-made-equal-with-operations-i/) | Easy |
 | 30 Mar | [2840. Check if Strings Can be Made Equal With Operations II](https://leetcode.com/problems/check-if-strings-can-be-made-equal-with-operations-ii/) | Medium |
+| 31 Mar | [3474. Lexicographically Smallest Generated String](https://leetcode.com/problems/lexicographically-smallest-generated-string/) | Hard |
