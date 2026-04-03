@@ -32,3 +32,9 @@
 | 28 Apr | [2033. Minimum Operations to Make a Uni-Value Grid](https://leetcode.com/problems/minimum-operations-to-make-a-uni-value-grid/) | Medium |
 | 29 Apr | [3225. Maximum Score From Grid Operations](https://leetcode.com/problems/maximum-score-from-grid-operations/) | Hard |
 | 30 Apr | [3742. Maximum Path Score in a Grid](https://leetcode.com/problems/maximum-path-score-in-a-grid/) | Medium |
+
+## More submissions
+
+| Day | Submission | Level |
+|---|---|---|
+| 3 Apr | Repeat submission (2 of 2) | |
