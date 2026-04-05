@@ -6,3 +6,4 @@
 | 2 Apr | [3418. Maximum Amount of Money Robot Can Earn](https://leetcode.com/problems/maximum-amount-of-money-robot-can-earn/) | Medium |
 | 3 Apr | [3661. Maximum Walls Destroyed by Robots](https://leetcode.com/problems/maximum-walls-destroyed-by-robots/) | Hard |
 | 4 Apr | [2075. Decode the Slanted Ciphertext](https://leetcode.com/problems/decode-the-slanted-ciphertext/) | Medium |
+| 5 Apr | [657. Robot Return to Origin](https://leetcode.com/problems/robot-return-to-origin/) | Easy |
