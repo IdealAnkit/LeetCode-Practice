@@ -8,3 +8,4 @@
 | 4 Apr | [2075. Decode the Slanted Ciphertext](https://leetcode.com/problems/decode-the-slanted-ciphertext/) | Medium |
 | 5 Apr | [657. Robot Return to Origin](https://leetcode.com/problems/robot-return-to-origin/) | Easy |
 | 6 Apr | [874. Walking Robot Simulation](https://leetcode.com/problems/walking-robot-simulation/) | Medium |
+| 7 Apr | [2069. Walking Robot Simulation II](https://leetcode.com/problems/walking-robot-simulation-ii/) | Medium |
