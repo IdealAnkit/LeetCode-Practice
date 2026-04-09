@@ -10,3 +10,4 @@
 | 6 Apr | [874. Walking Robot Simulation](https://leetcode.com/problems/walking-robot-simulation/) | Medium |
 | 7 Apr | [2069. Walking Robot Simulation II](https://leetcode.com/problems/walking-robot-simulation-ii/) | Medium |
 | 8 Apr | [3653. XOR After Range Multiplication Queries I](https://leetcode.com/problems/xor-after-range-multiplication-queries-i/) | Medium |
+| 9 Apr | [3655. XOR After Range Multiplication Queries II](https://leetcode.com/problems/xor-after-range-multiplication-queries-ii/) | Hard |
