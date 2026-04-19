@@ -20,3 +20,4 @@
 | 16 Apr | [3488. Closest Equal Element Queries](https://leetcode.com/problems/closest-equal-element-queries/) | Medium |
 | 17 Apr | [3761. Minimum Absolute Distance Between Mirror Pairs](https://leetcode.com/problems/minimum-absolute-distance-between-mirror-pairs/) | Medium |
 | 18 Apr | [3783. Mirror Distance of an Integer](https://leetcode.com/problems/mirror-distance-of-an-integer/) | Easy |
+| 19 Apr | [1855. Maximum Distance Between a Pair of Values](https://leetcode.com/problems/maximum-distance-between-a-pair-of-values/) | Medium |
