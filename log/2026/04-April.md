@@ -25,3 +25,4 @@
 | 21 Apr | [1722. Minimize Hamming Distance After Swap Operations](https://leetcode.com/problems/minimize-hamming-distance-after-swap-operations/) | Medium |
 | 22 Apr | [2452. Words Within Two Edits of Dictionary](https://leetcode.com/problems/words-within-two-edits-of-dictionary/) | Medium |
 | 23 Apr | [2615. Sum of Distances](https://leetcode.com/problems/sum-of-distances/) | Medium |
+| 24 Apr | [2833. Furthest Point From Origin](https://leetcode.com/problems/furthest-point-from-origin/) | Easy |
