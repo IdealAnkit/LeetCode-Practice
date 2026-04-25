@@ -26,3 +26,4 @@
 | 22 Apr | [2452. Words Within Two Edits of Dictionary](https://leetcode.com/problems/words-within-two-edits-of-dictionary/) | Medium |
 | 23 Apr | [2615. Sum of Distances](https://leetcode.com/problems/sum-of-distances/) | Medium |
 | 24 Apr | [2833. Furthest Point From Origin](https://leetcode.com/problems/furthest-point-from-origin/) | Easy |
+| 25 Apr | [3464. Maximize the Distance Between Points on a Square](https://leetcode.com/problems/maximize-the-distance-between-points-on-a-square/) | Hard |
