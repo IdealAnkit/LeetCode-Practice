@@ -6,3 +6,4 @@
 | 2 May | [788. Rotated Digits](https://leetcode.com/problems/rotated-digits/) | Medium |
 | 3 May | [796. Rotate String](https://leetcode.com/problems/rotate-string/) | Easy |
 | 4 May | [48. Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium |
+| 5 May | [61. Rotate List](https://leetcode.com/problems/rotate-list/) | Medium |
