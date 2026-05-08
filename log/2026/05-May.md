@@ -9,3 +9,4 @@
 | 5 May | [61. Rotate List](https://leetcode.com/problems/rotate-list/) | Medium |
 | 6 May | [1861. Rotating the Box](https://leetcode.com/problems/rotating-the-box/) | Medium |
 | 7 May | [3660. Jump Game IX](https://leetcode.com/problems/jump-game-ix/) | Medium |
+| 8 May | [3629. Minimum Jumps to Reach End via Prime Teleportation](https://leetcode.com/problems/minimum-jumps-to-reach-end-via-prime-teleportation/) | Medium |
