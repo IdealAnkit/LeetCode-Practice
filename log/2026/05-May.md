@@ -12,3 +12,4 @@
 | 8 May | [3629. Minimum Jumps to Reach End via Prime Teleportation](https://leetcode.com/problems/minimum-jumps-to-reach-end-via-prime-teleportation/) | Medium |
 | 9 May | [1914. Cyclically Rotating a Grid](https://leetcode.com/problems/cyclically-rotating-a-grid/) | Medium |
 | 10 May | [2770. Maximum Number of Jumps to Reach the Last Index](https://leetcode.com/problems/maximum-number-of-jumps-to-reach-the-last-index/) | Medium |
+| 11 May | [2553. Separate the Digits in an Array](https://leetcode.com/problems/separate-the-digits-in-an-array/) | Easy |
