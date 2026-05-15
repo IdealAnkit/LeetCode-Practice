@@ -33,3 +33,9 @@
 | 29 May | [3300. Minimum Element After Replacement With Digit Sum](https://leetcode.com/problems/minimum-element-after-replacement-with-digit-sum/) | Easy |
 | 30 May | [3161. Block Placement Queries](https://leetcode.com/problems/block-placement-queries/) | Hard |
 | 31 May | [2126. Destroying Asteroids](https://leetcode.com/problems/destroying-asteroids/) | Medium |
+
+## More submissions
+
+| Day | Submission | Level |
+|---|---|---|
+| 15 May | [242. Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy |
