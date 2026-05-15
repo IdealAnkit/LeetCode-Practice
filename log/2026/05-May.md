@@ -16,3 +16,4 @@
 | 12 May | [1665. Minimum Initial Energy to Finish Tasks](https://leetcode.com/problems/minimum-initial-energy-to-finish-tasks/) | Hard |
 | 13 May | [1674. Minimum Moves to Make Array Complementary](https://leetcode.com/problems/minimum-moves-to-make-array-complementary/) | Medium |
 | 14 May | [2784. Check if Array is Good](https://leetcode.com/problems/check-if-array-is-good/) | Easy |
+| 15 May | [153. Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Medium |
