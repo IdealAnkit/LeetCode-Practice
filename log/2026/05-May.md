@@ -39,3 +39,4 @@
 | Day | Submission | Level |
 |---|---|---|
 | 15 May | [242. Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy |
+| 15 May | [258. Add Digits](https://leetcode.com/problems/add-digits/) | Easy |
