@@ -18,3 +18,4 @@
 | 14 May | [2784. Check if Array is Good](https://leetcode.com/problems/check-if-array-is-good/) | Easy |
 | 15 May | [153. Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Medium |
 | 16 May | [154. Find Minimum in Rotated Sorted Array II](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii/) | Hard |
+| 17 May | [1306. Jump Game III](https://leetcode.com/problems/jump-game-iii/) | Medium |
