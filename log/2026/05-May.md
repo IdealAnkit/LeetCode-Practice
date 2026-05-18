@@ -19,3 +19,4 @@
 | 15 May | [153. Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Medium |
 | 16 May | [154. Find Minimum in Rotated Sorted Array II](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii/) | Hard |
 | 17 May | [1306. Jump Game III](https://leetcode.com/problems/jump-game-iii/) | Medium |
+| 18 May | [1345. Jump Game IV](https://leetcode.com/problems/jump-game-iv/) | Hard |
