@@ -22,3 +22,4 @@
 | 18 May | [1345. Jump Game IV](https://leetcode.com/problems/jump-game-iv/) | Hard |
 | 19 May | [2540. Minimum Common Value](https://leetcode.com/problems/minimum-common-value/) | Easy |
 | 20 May | [2657. Find the Prefix Common Array of Two Arrays](https://leetcode.com/problems/find-the-prefix-common-array-of-two-arrays/) | Medium |
+| 21 May | [3043. Find the Length of the Longest Common Prefix](https://leetcode.com/problems/find-the-length-of-the-longest-common-prefix/) | Medium |
