@@ -25,3 +25,4 @@
 | 21 May | [3043. Find the Length of the Longest Common Prefix](https://leetcode.com/problems/find-the-length-of-the-longest-common-prefix/) | Medium |
 | 22 May | [33. Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Medium |
 | 23 May | [1752. Check if Array Is Sorted and Rotated](https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/) | Easy |
+| 24 May | [1340. Jump Game V](https://leetcode.com/problems/jump-game-v/) | Hard |
