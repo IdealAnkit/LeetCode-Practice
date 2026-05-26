@@ -27,3 +27,4 @@
 | 23 May | [1752. Check if Array Is Sorted and Rotated](https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/) | Easy |
 | 24 May | [1340. Jump Game V](https://leetcode.com/problems/jump-game-v/) | Hard |
 | 25 May | [1871. Jump Game VII](https://leetcode.com/problems/jump-game-vii/) | Medium |
+| 26 May | [3120. Count the Number of Special Characters I](https://leetcode.com/problems/count-the-number-of-special-characters-i/) | Easy |
