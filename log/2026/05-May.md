@@ -28,3 +28,4 @@
 | 24 May | [1340. Jump Game V](https://leetcode.com/problems/jump-game-v/) | Hard |
 | 25 May | [1871. Jump Game VII](https://leetcode.com/problems/jump-game-vii/) | Medium |
 | 26 May | [3120. Count the Number of Special Characters I](https://leetcode.com/problems/count-the-number-of-special-characters-i/) | Easy |
+| 27 May | [3121. Count the Number of Special Characters II](https://leetcode.com/problems/count-the-number-of-special-characters-ii/) | Medium |
