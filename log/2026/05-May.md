@@ -29,3 +29,4 @@
 | 25 May | [1871. Jump Game VII](https://leetcode.com/problems/jump-game-vii/) | Medium |
 | 26 May | [3120. Count the Number of Special Characters I](https://leetcode.com/problems/count-the-number-of-special-characters-i/) | Easy |
 | 27 May | [3121. Count the Number of Special Characters II](https://leetcode.com/problems/count-the-number-of-special-characters-ii/) | Medium |
+| 28 May | [3093. Longest Common Suffix Queries](https://leetcode.com/problems/longest-common-suffix-queries/) | Hard |
