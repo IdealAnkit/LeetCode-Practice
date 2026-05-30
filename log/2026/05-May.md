@@ -31,3 +31,4 @@
 | 27 May | [3121. Count the Number of Special Characters II](https://leetcode.com/problems/count-the-number-of-special-characters-ii/) | Medium |
 | 28 May | [3093. Longest Common Suffix Queries](https://leetcode.com/problems/longest-common-suffix-queries/) | Hard |
 | 29 May | [3300. Minimum Element After Replacement With Digit Sum](https://leetcode.com/problems/minimum-element-after-replacement-with-digit-sum/) | Easy |
+| 30 May | [3161. Block Placement Queries](https://leetcode.com/problems/block-placement-queries/) | Hard |
