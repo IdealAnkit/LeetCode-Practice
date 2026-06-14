@@ -15,3 +15,4 @@
 | 11 Jun | [3558. Number of Ways to Assign Edge Weights I](https://leetcode.com/problems/number-of-ways-to-assign-edge-weights-i/) | Medium |
 | 12 Jun | [3559. Number of Ways to Assign Edge Weights II](https://leetcode.com/problems/number-of-ways-to-assign-edge-weights-ii/) | Hard |
 | 13 Jun | [3838. Weighted Word Mapping](https://leetcode.com/problems/weighted-word-mapping/) | Easy |
+| 14 Jun | [2130. Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/) | Medium |
