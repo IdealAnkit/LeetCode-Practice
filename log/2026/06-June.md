@@ -17,3 +17,4 @@
 | 13 Jun | [3838. Weighted Word Mapping](https://leetcode.com/problems/weighted-word-mapping/) | Easy |
 | 14 Jun | [2130. Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/) | Medium |
 | 15 Jun | [2095. Delete the Middle Node of a Linked List](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/) | Medium |
+| 16 Jun | [3612. Process String with Special Operations I](https://leetcode.com/problems/process-string-with-special-operations-i/) | Medium |
