@@ -32,3 +32,9 @@
 | 28 Jun | [1846. Maximum Element After Decreasing and Rearranging](https://leetcode.com/problems/maximum-element-after-decreasing-and-rearranging/) | Medium |
 | 29 Jun | [1967. Number of Strings That Appear as Substrings in Word](https://leetcode.com/problems/number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | 30 Jun | [1358. Number of Substrings Containing All Three Characters](https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/) | Medium |
+
+## More submissions
+
+| Day | Submission | Level |
+|---|---|---|
+| 23 Jun | Repeat submission (2 of 2) | |
