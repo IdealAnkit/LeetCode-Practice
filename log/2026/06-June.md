@@ -38,3 +38,4 @@
 | Day | Submission | Level |
 |---|---|---|
 | 23 Jun | Repeat submission (2 of 2) | |
+| 27 Jun | Repeat submission (2 of 2) | |
