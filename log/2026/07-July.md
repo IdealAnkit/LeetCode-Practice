@@ -4,3 +4,4 @@
 |---|---|---|
 | 1 Jul | [2812. Find the Safest Path in a Grid](https://leetcode.com/problems/find-the-safest-path-in-a-grid/) | Medium |
 | 2 Jul | [3286. Find a Safe Walk Through a Grid](https://leetcode.com/problems/find-a-safe-walk-through-a-grid/) | Medium |
+| 3 Jul | [3620. Network Recovery Pathways](https://leetcode.com/problems/network-recovery-pathways/) | Hard |
