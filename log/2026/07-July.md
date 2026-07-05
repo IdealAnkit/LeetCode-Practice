@@ -6,3 +6,4 @@
 | 2 Jul | [3286. Find a Safe Walk Through a Grid](https://leetcode.com/problems/find-a-safe-walk-through-a-grid/) | Medium |
 | 3 Jul | [3620. Network Recovery Pathways](https://leetcode.com/problems/network-recovery-pathways/) | Hard |
 | 4 Jul | [2492. Minimum Score of a Path Between Two Cities](https://leetcode.com/problems/minimum-score-of-a-path-between-two-cities/) | Medium |
+| 5 Jul | [1301. Number of Paths with Max Score](https://leetcode.com/problems/number-of-paths-with-max-score/) | Hard |
