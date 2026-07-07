@@ -8,3 +8,4 @@
 | 4 Jul | [2492. Minimum Score of a Path Between Two Cities](https://leetcode.com/problems/minimum-score-of-a-path-between-two-cities/) | Medium |
 | 5 Jul | [1301. Number of Paths with Max Score](https://leetcode.com/problems/number-of-paths-with-max-score/) | Hard |
 | 6 Jul | [1288. Remove Covered Intervals](https://leetcode.com/problems/remove-covered-intervals/) | Medium |
+| 7 Jul | [3754. Concatenate Non-Zero Digits and Multiply by Sum I](https://leetcode.com/problems/concatenate-non-zero-digits-and-multiply-by-sum-i/) | Easy |
