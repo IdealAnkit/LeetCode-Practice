@@ -14,3 +14,4 @@
 | 10 Jul | [3534. Path Existence Queries in a Graph II](https://leetcode.com/problems/path-existence-queries-in-a-graph-ii/) | Hard |
 | 11 Jul | [2685. Count the Number of Complete Components](https://leetcode.com/problems/count-the-number-of-complete-components/) | Medium |
 | 12 Jul | [1331. Rank Transform of an Array](https://leetcode.com/problems/rank-transform-of-an-array/) | Easy |
+| 13 Jul | [1291. Sequential Digits](https://leetcode.com/problems/sequential-digits/) | Medium |
