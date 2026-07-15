@@ -16,3 +16,4 @@
 | 12 Jul | [1331. Rank Transform of an Array](https://leetcode.com/problems/rank-transform-of-an-array/) | Easy |
 | 13 Jul | [1291. Sequential Digits](https://leetcode.com/problems/sequential-digits/) | Medium |
 | 14 Jul | [3336. Find the Number of Subsequences With Equal GCD](https://leetcode.com/problems/find-the-number-of-subsequences-with-equal-gcd/) | Hard |
+| 15 Jul | [3658. GCD of Odd and Even Sums](https://leetcode.com/problems/gcd-of-odd-and-even-sums/) | Easy |
