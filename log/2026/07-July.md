@@ -22,3 +22,4 @@
 | 18 Jul | [1979. Find Greatest Common Divisor of Array](https://leetcode.com/problems/find-greatest-common-divisor-of-array/) | Easy |
 | 19 Jul | [1081. Smallest Subsequence of Distinct Characters](https://leetcode.com/problems/smallest-subsequence-of-distinct-characters/) | Medium |
 | 20 Jul | [1260. Shift 2D Grid](https://leetcode.com/problems/shift-2d-grid/) | Easy |
+| 21 Jul | [3499. Maximize Active Section with Trade I](https://leetcode.com/problems/maximize-active-section-with-trade-i/) | Medium |
