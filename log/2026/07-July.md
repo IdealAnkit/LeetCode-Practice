@@ -24,3 +24,4 @@
 | 20 Jul | [1260. Shift 2D Grid](https://leetcode.com/problems/shift-2d-grid/) | Easy |
 | 21 Jul | [3499. Maximize Active Section with Trade I](https://leetcode.com/problems/maximize-active-section-with-trade-i/) | Medium |
 | 22 Jul | [3501. Maximize Active Section with Trade II](https://leetcode.com/problems/maximize-active-section-with-trade-ii/) | Hard |
+| 23 Jul | [3513. Number of Unique XOR Triplets I](https://leetcode.com/problems/number-of-unique-xor-triplets-i/) | Medium |
