@@ -33,3 +33,9 @@
 | 29 Aug | [2948. Make Lexicographically Smallest Array by Swapping Elements](https://leetcode.com/problems/make-lexicographically-smallest-array-by-swapping-elements/) | Medium |
 | 30 Aug | [2091. Removing Minimum and Maximum From Array](https://leetcode.com/problems/removing-minimum-and-maximum-from-array/) | Medium |
 | 31 Aug | [2058. Find the Minimum and Maximum Number of Nodes Between Critical Points](https://leetcode.com/problems/find-the-minimum-and-maximum-number-of-nodes-between-critical-points/) | Medium |
+
+## More submissions
+
+| Day | Submission | Level |
+|---|---|---|
+| 6 Aug | [175. Combine Two Tables](https://leetcode.com/problems/combine-two-tables/) | Easy |
