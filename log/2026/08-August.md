@@ -8,3 +8,4 @@
 | 4 Aug | [3731. Find Missing Elements](https://leetcode.com/problems/find-missing-elements/) | Easy |
 | 5 Aug | [3310. Remove Methods From Project](https://leetcode.com/problems/remove-methods-from-project/) | Medium |
 | 6 Aug | [3345. Smallest Divisible Digit Product I](https://leetcode.com/problems/smallest-divisible-digit-product-i/) | Easy |
+| 7 Aug | [3348. Smallest Divisible Digit Product II](https://leetcode.com/problems/smallest-divisible-digit-product-ii/) | Hard |
