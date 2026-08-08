@@ -9,3 +9,4 @@
 | 5 Aug | [3310. Remove Methods From Project](https://leetcode.com/problems/remove-methods-from-project/) | Medium |
 | 6 Aug | [3345. Smallest Divisible Digit Product I](https://leetcode.com/problems/smallest-divisible-digit-product-i/) | Easy |
 | 7 Aug | [3348. Smallest Divisible Digit Product II](https://leetcode.com/problems/smallest-divisible-digit-product-ii/) | Hard |
+| 8 Aug | [3302. Find the Lexicographically Smallest Valid Sequence](https://leetcode.com/problems/find-the-lexicographically-smallest-valid-sequence/) | Medium |
