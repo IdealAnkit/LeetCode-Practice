@@ -10,3 +10,4 @@
 | 6 Aug | [3345. Smallest Divisible Digit Product I](https://leetcode.com/problems/smallest-divisible-digit-product-i/) | Easy |
 | 7 Aug | [3348. Smallest Divisible Digit Product II](https://leetcode.com/problems/smallest-divisible-digit-product-ii/) | Hard |
 | 8 Aug | [3302. Find the Lexicographically Smallest Valid Sequence](https://leetcode.com/problems/find-the-lexicographically-smallest-valid-sequence/) | Medium |
+| 9 Aug | [1140. Stone Game II](https://leetcode.com/problems/stone-game-ii/) | Medium |
