@@ -12,3 +12,4 @@
 | 8 Aug | [3302. Find the Lexicographically Smallest Valid Sequence](https://leetcode.com/problems/find-the-lexicographically-smallest-valid-sequence/) | Medium |
 | 9 Aug | [1140. Stone Game II](https://leetcode.com/problems/stone-game-ii/) | Medium |
 | 10 Aug | [1510. Stone Game IV](https://leetcode.com/problems/stone-game-iv/) | Hard |
+| 11 Aug | [2996. Smallest Missing Integer Greater Than Sequential Prefix Sum](https://leetcode.com/problems/smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
