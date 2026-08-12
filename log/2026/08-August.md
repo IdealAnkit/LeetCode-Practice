@@ -13,3 +13,4 @@
 | 9 Aug | [1140. Stone Game II](https://leetcode.com/problems/stone-game-ii/) | Medium |
 | 10 Aug | [1510. Stone Game IV](https://leetcode.com/problems/stone-game-iv/) | Hard |
 | 11 Aug | [2996. Smallest Missing Integer Greater Than Sequential Prefix Sum](https://leetcode.com/problems/smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
+| 12 Aug | [2958. Length of Longest Subarray With at Most K Frequency](https://leetcode.com/problems/length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
