@@ -17,3 +17,4 @@
 | 13 Aug | [2213. Longest Substring of One Repeating Character](https://leetcode.com/problems/longest-substring-of-one-repeating-character/) | Hard |
 | 14 Aug | [3090. Maximum Length Substring With Two Occurrences](https://leetcode.com/problems/maximum-length-substring-with-two-occurrences/) | Easy |
 | 15 Aug | [3702. Longest Subsequence With Non-Zero Bitwise XOR](https://leetcode.com/problems/longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
+| 16 Aug | [2029. Stone Game IX](https://leetcode.com/problems/stone-game-ix/) | Medium |
