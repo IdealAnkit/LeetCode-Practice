@@ -19,3 +19,4 @@
 | 15 Aug | [3702. Longest Subsequence With Non-Zero Bitwise XOR](https://leetcode.com/problems/longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
 | 16 Aug | [2029. Stone Game IX](https://leetcode.com/problems/stone-game-ix/) | Medium |
 | 17 Aug | [1563. Stone Game V](https://leetcode.com/problems/stone-game-v/) | Hard |
+| 18 Aug | [3471. Find the Largest Almost Missing Integer](https://leetcode.com/problems/find-the-largest-almost-missing-integer/) | Easy |
