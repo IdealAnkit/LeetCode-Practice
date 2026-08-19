@@ -20,3 +20,4 @@
 | 16 Aug | [2029. Stone Game IX](https://leetcode.com/problems/stone-game-ix/) | Medium |
 | 17 Aug | [1563. Stone Game V](https://leetcode.com/problems/stone-game-v/) | Hard |
 | 18 Aug | [3471. Find the Largest Almost Missing Integer](https://leetcode.com/problems/find-the-largest-almost-missing-integer/) | Easy |
+| 19 Aug | [1386. Cinema Seat Allocation](https://leetcode.com/problems/cinema-seat-allocation/) | Medium |
