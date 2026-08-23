@@ -24,3 +24,4 @@
 | 20 Aug | [3069. Distribute Elements Into Two Arrays I](https://leetcode.com/problems/distribute-elements-into-two-arrays-i/) | Easy |
 | 21 Aug | [3116. Kth Smallest Amount With Single Denomination Combination](https://leetcode.com/problems/kth-smallest-amount-with-single-denomination-combination/) | Hard |
 | 22 Aug | [3622. Check Divisibility by Digit Sum and Product](https://leetcode.com/problems/check-divisibility-by-digit-sum-and-product/) | Easy |
+| 23 Aug | [1927. Sum Game](https://leetcode.com/problems/sum-game/) | Medium |
