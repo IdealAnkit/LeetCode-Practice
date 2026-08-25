@@ -26,3 +26,4 @@
 | 22 Aug | [3622. Check Divisibility by Digit Sum and Product](https://leetcode.com/problems/check-divisibility-by-digit-sum-and-product/) | Easy |
 | 23 Aug | [1927. Sum Game](https://leetcode.com/problems/sum-game/) | Medium |
 | 24 Aug | [1872. Stone Game VIII](https://leetcode.com/problems/stone-game-viii/) | Hard |
+| 25 Aug | [3718. Smallest Missing Multiple of K](https://leetcode.com/problems/smallest-missing-multiple-of-k/) | Easy |
