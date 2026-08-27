@@ -28,3 +28,4 @@
 | 24 Aug | [1872. Stone Game VIII](https://leetcode.com/problems/stone-game-viii/) | Hard |
 | 25 Aug | [3718. Smallest Missing Multiple of K](https://leetcode.com/problems/smallest-missing-multiple-of-k/) | Easy |
 | 26 Aug | [2904. Shortest and Lexicographically Smallest Beautiful String](https://leetcode.com/problems/shortest-and-lexicographically-smallest-beautiful-string/) | Medium |
+| 27 Aug | [3720. Lexicographically Smallest Permutation Greater Than Target](https://leetcode.com/problems/lexicographically-smallest-permutation-greater-than-target/) | Medium |
