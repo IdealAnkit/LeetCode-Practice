@@ -6,3 +6,4 @@
 | 2 Sep | [3875. Construct Uniform Parity Array I](https://leetcode.com/problems/construct-uniform-parity-array-i/) | Easy |
 | 3 Sep | [3876. Construct Uniform Parity Array II](https://leetcode.com/problems/construct-uniform-parity-array-ii/) | Medium |
 | 4 Sep | [3903. Smallest Stable Index I](https://leetcode.com/problems/smallest-stable-index-i/) | Easy |
+| 5 Sep | [3904. Smallest Stable Index II](https://leetcode.com/problems/smallest-stable-index-ii/) | Medium |
