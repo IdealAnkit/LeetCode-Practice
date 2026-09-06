@@ -32,3 +32,9 @@
 | 28 Sep | [1614. Maximum Nesting Depth of the Parentheses](https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/) | Easy |
 | 29 Sep | [2267. Check if There Is a Valid Parentheses String Path](https://leetcode.com/problems/check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | 30 Sep | [1111. Maximum Nesting Depth of Two Valid Parentheses Strings](https://leetcode.com/problems/maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
+
+## More submissions
+
+| Day | Submission | Level |
+|---|---|---|
+| 6 Sep | Repeat submission (2 of 2) | |
