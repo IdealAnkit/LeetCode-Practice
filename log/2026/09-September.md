@@ -10,3 +10,4 @@
 | 6 Sep | [115. Distinct Subsequences](https://leetcode.com/problems/distinct-subsequences/) | Hard |
 | 7 Sep | [940. Distinct Subsequences II](https://leetcode.com/problems/distinct-subsequences-ii/) | Hard |
 | 8 Sep | [3870. Count Commas in Range](https://leetcode.com/problems/count-commas-in-range/) | Easy |
+| 9 Sep | [3871. Count Commas in Range II](https://leetcode.com/problems/count-commas-in-range-ii/) | Medium |
