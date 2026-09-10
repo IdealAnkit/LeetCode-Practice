@@ -11,3 +11,4 @@
 | 7 Sep | [940. Distinct Subsequences II](https://leetcode.com/problems/distinct-subsequences-ii/) | Hard |
 | 8 Sep | [3870. Count Commas in Range](https://leetcode.com/problems/count-commas-in-range/) | Easy |
 | 9 Sep | [3871. Count Commas in Range II](https://leetcode.com/problems/count-commas-in-range-ii/) | Medium |
+| 10 Sep | [2265. Count Nodes Equal to Average of Subtree](https://leetcode.com/problems/count-nodes-equal-to-average-of-subtree/) | Medium |
