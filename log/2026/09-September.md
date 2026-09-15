@@ -16,3 +16,4 @@
 | 12 Sep | [3414. Maximum Score of Non-overlapping Intervals](https://leetcode.com/problems/maximum-score-of-non-overlapping-intervals/) | Hard |
 | 13 Sep | [835. Image Overlap](https://leetcode.com/problems/image-overlap/) | Medium |
 | 14 Sep | [836. Rectangle Overlap](https://leetcode.com/problems/rectangle-overlap/) | Easy |
+| 15 Sep | [2472. Maximum Number of Non-overlapping Palindrome Substrings](https://leetcode.com/problems/maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
