@@ -17,3 +17,4 @@
 | 13 Sep | [835. Image Overlap](https://leetcode.com/problems/image-overlap/) | Medium |
 | 14 Sep | [836. Rectangle Overlap](https://leetcode.com/problems/rectangle-overlap/) | Easy |
 | 15 Sep | [2472. Maximum Number of Non-overlapping Palindrome Substrings](https://leetcode.com/problems/maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
+| 16 Sep | [1621. Number of Sets of K Non-Overlapping Line Segments](https://leetcode.com/problems/number-of-sets-of-k-non-overlapping-line-segments/) | Medium |
