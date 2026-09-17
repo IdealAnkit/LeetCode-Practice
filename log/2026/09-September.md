@@ -18,3 +18,4 @@
 | 14 Sep | [836. Rectangle Overlap](https://leetcode.com/problems/rectangle-overlap/) | Easy |
 | 15 Sep | [2472. Maximum Number of Non-overlapping Palindrome Substrings](https://leetcode.com/problems/maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | 16 Sep | [1621. Number of Sets of K Non-Overlapping Line Segments](https://leetcode.com/problems/number-of-sets-of-k-non-overlapping-line-segments/) | Medium |
+| 17 Sep | [1477. Find Two Non-overlapping Sub-arrays Each With Target Sum](https://leetcode.com/problems/find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
