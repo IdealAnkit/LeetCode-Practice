@@ -22,3 +22,4 @@
 | 18 Sep | [1520. Maximum Number of Non-Overlapping Substrings](https://leetcode.com/problems/maximum-number-of-non-overlapping-substrings/) | Hard |
 | 19 Sep | [1401. Circle and Rectangle Overlapping](https://leetcode.com/problems/circle-and-rectangle-overlapping/) | Medium |
 | 20 Sep | [3498. Reverse Degree of a String](https://leetcode.com/problems/reverse-degree-of-a-string/) | Easy |
+| 21 Sep | [3524. Find X Value of Array I](https://leetcode.com/problems/find-x-value-of-array-i/) | Medium |
