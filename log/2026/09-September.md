@@ -27,3 +27,4 @@
 | 23 Sep | [1658. Minimum Operations to Reduce X to Zero](https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero/) | Medium |
 | 24 Sep | [3550. Smallest Index With Digit Sum Equal to Index](https://leetcode.com/problems/smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | 25 Sep | [1096. Brace Expansion II](https://leetcode.com/problems/brace-expansion-ii/) | Hard |
+| 26 Sep | [1807. Evaluate the Bracket Pairs of a String](https://leetcode.com/problems/evaluate-the-bracket-pairs-of-a-string/) | Medium |
