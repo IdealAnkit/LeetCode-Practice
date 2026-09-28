@@ -29,3 +29,4 @@
 | 25 Sep | [1096. Brace Expansion II](https://leetcode.com/problems/brace-expansion-ii/) | Hard |
 | 26 Sep | [1807. Evaluate the Bracket Pairs of a String](https://leetcode.com/problems/evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | 27 Sep | [1190. Reverse Substrings Between Each Pair of Parentheses](https://leetcode.com/problems/reverse-substrings-between-each-pair-of-parentheses/) | Medium |
+| 28 Sep | [1614. Maximum Nesting Depth of the Parentheses](https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/) | Easy |
