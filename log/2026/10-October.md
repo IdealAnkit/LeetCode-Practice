@@ -3,3 +3,4 @@
 | Solved on | Daily question | Level |
 |---|---|---|
 | 1 Oct | [20. Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy |
+| 2 Oct | [22. Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium |
