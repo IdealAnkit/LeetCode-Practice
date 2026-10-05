@@ -6,3 +6,4 @@
 | 2 Oct | [22. Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium |
 | 3 Oct | [32. Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/) | Hard |
 | 4 Oct | [678. Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | Medium |
+| 5 Oct | [856. Score of Parentheses](https://leetcode.com/problems/score-of-parentheses/) | Medium |
