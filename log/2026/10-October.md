@@ -7,3 +7,4 @@
 | 3 Oct | [32. Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/) | Hard |
 | 4 Oct | [678. Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | Medium |
 | 5 Oct | [856. Score of Parentheses](https://leetcode.com/problems/score-of-parentheses/) | Medium |
+| 6 Oct | [921. Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) | Medium |
