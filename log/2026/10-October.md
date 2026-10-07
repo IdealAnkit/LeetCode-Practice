@@ -8,3 +8,4 @@
 | 4 Oct | [678. Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | Medium |
 | 5 Oct | [856. Score of Parentheses](https://leetcode.com/problems/score-of-parentheses/) | Medium |
 | 6 Oct | [921. Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) | Medium |
+| 7 Oct | [301. Remove Invalid Parentheses](https://leetcode.com/problems/remove-invalid-parentheses/) | Hard |
