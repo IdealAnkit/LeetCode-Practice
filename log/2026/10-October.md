@@ -21,3 +21,4 @@
 | 17 Oct | [3551. Minimum Swaps to Sort by Digit Sum](https://leetcode.com/problems/minimum-swaps-to-sort-by-digit-sum/) | Medium |
 | 18 Oct | [1569. Number of Ways to Reorder Array to Get Same BST](https://leetcode.com/problems/number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | 19 Oct | [2089. Find Target Indices After Sorting Array](https://leetcode.com/problems/find-target-indices-after-sorting-array/) | Easy |
+| 20 Oct | [3886. Sum of Sortable Integers](https://leetcode.com/problems/sum-of-sortable-integers/) | Hard |
