@@ -24,3 +24,4 @@
 | 20 Oct | [3886. Sum of Sortable Integers](https://leetcode.com/problems/sum-of-sortable-integers/) | Hard |
 | 21 Oct | [3863. Minimum Operations to Sort a String](https://leetcode.com/problems/minimum-operations-to-sort-a-string/) | Medium |
 | 22 Oct | [3942. Minimum Operations to Sort a Permutation](https://leetcode.com/problems/minimum-operations-to-sort-a-permutation/) | Medium |
+| 23 Oct | [3644. Maximum K to Sort a Permutation](https://leetcode.com/problems/maximum-k-to-sort-a-permutation/) | Medium |
