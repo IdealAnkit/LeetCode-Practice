@@ -25,3 +25,4 @@
 | 21 Oct | [3863. Minimum Operations to Sort a String](https://leetcode.com/problems/minimum-operations-to-sort-a-string/) | Medium |
 | 22 Oct | [3942. Minimum Operations to Sort a Permutation](https://leetcode.com/problems/minimum-operations-to-sort-a-permutation/) | Medium |
 | 23 Oct | [3644. Maximum K to Sort a Permutation](https://leetcode.com/problems/maximum-k-to-sort-a-permutation/) | Medium |
+| 24 Oct | [2409. Count Days Spent Together](https://leetcode.com/problems/count-days-spent-together/) | Easy |
