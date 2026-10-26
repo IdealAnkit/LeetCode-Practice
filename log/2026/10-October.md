@@ -27,3 +27,4 @@
 | 23 Oct | [3644. Maximum K to Sort a Permutation](https://leetcode.com/problems/maximum-k-to-sort-a-permutation/) | Medium |
 | 24 Oct | [2409. Count Days Spent Together](https://leetcode.com/problems/count-days-spent-together/) | Easy |
 | 25 Oct | [1254. Number of Closed Islands](https://leetcode.com/problems/number-of-closed-islands/) | Medium |
+| 26 Oct | [3619. Count Islands With Total Value Divisible by K](https://leetcode.com/problems/count-islands-with-total-value-divisible-by-k/) | Medium |
