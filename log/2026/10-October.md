@@ -32,3 +32,4 @@
 | 28 Oct | [3882. Minimum XOR Path in a Grid](https://leetcode.com/problems/minimum-xor-path-in-a-grid/) | Medium |
 | 29 Oct | [3841. Palindromic Path Queries in a Tree](https://leetcode.com/problems/palindromic-path-queries-in-a-tree/) | Hard |
 | 30 Oct | [3970. Shortest Path With At Most K Consecutive Identical Characters](https://leetcode.com/problems/shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
+| 31 Oct | [3665. Twisted Mirror Path Count](https://leetcode.com/problems/twisted-mirror-path-count/) | Medium |
