@@ -32,3 +32,9 @@
 | 28 Nov | [3947. Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | Medium |
 | 29 Nov | [2076. Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Hard |
 | 30 Nov | [1357. Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | Medium |
+
+## More submissions
+
+| Day | Submission | Level |
+|---|---|---|
+| 6 Nov | Repeat submission (2 of 2) | |
