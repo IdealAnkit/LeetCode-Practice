@@ -8,3 +8,4 @@
 | 4 Nov | [3505. Minimum Operations to Make Elements Within K Subarrays Equal](https://leetcode.com/problems/minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | 5 Nov | [1385. Find the Distance Value Between Two Arrays](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) | Easy |
 | 6 Nov | [2747. Count Zero Request Servers](https://leetcode.com/problems/count-zero-request-servers/) | Medium |
+| 7 Nov | [1882. Process Tasks Using Servers](https://leetcode.com/problems/process-tasks-using-servers/) | Medium |
