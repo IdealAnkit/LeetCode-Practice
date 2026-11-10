@@ -11,3 +11,4 @@
 | 7 Nov | [1882. Process Tasks Using Servers](https://leetcode.com/problems/process-tasks-using-servers/) | Medium |
 | 8 Nov | [1267. Count Servers that Communicate](https://leetcode.com/problems/count-servers-that-communicate/) | Medium |
 | 9 Nov | [1606. Find Servers That Handled Most Number of Requests](https://leetcode.com/problems/find-servers-that-handled-most-number-of-requests/) | Hard |
+| 10 Nov | [3693. Climbing Stairs II](https://leetcode.com/problems/climbing-stairs-ii/) | Medium |
