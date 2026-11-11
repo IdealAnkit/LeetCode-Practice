@@ -12,3 +12,4 @@
 | 8 Nov | [1267. Count Servers that Communicate](https://leetcode.com/problems/count-servers-that-communicate/) | Medium |
 | 9 Nov | [1606. Find Servers That Handled Most Number of Requests](https://leetcode.com/problems/find-servers-that-handled-most-number-of-requests/) | Hard |
 | 10 Nov | [3693. Climbing Stairs II](https://leetcode.com/problems/climbing-stairs-ii/) | Medium |
+| 11 Nov | [3789. Minimum Cost to Acquire Required Items](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) | Medium |
