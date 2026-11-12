@@ -13,3 +13,4 @@
 | 9 Nov | [1606. Find Servers That Handled Most Number of Requests](https://leetcode.com/problems/find-servers-that-handled-most-number-of-requests/) | Hard |
 | 10 Nov | [3693. Climbing Stairs II](https://leetcode.com/problems/climbing-stairs-ii/) | Medium |
 | 11 Nov | [3789. Minimum Cost to Acquire Required Items](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) | Medium |
+| 12 Nov | [3105. Longest Strictly Increasing or Strictly Decreasing Subarray](https://leetcode.com/problems/longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
