@@ -14,3 +14,4 @@
 | 10 Nov | [3693. Climbing Stairs II](https://leetcode.com/problems/climbing-stairs-ii/) | Medium |
 | 11 Nov | [3789. Minimum Cost to Acquire Required Items](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) | Medium |
 | 12 Nov | [3105. Longest Strictly Increasing or Strictly Decreasing Subarray](https://leetcode.com/problems/longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
+| 13 Nov | [3420. Count Non-Decreasing Subarrays After K Operations](https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations/) | Hard |
