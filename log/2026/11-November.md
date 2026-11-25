@@ -26,3 +26,4 @@
 | 22 Nov | [2124. Check if All A's Appears Before All B's](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | Easy |
 | 23 Nov | [1352. Product of the Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) | Medium |
 | 24 Nov | [3411. Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | Easy |
+| 25 Nov | [3934. Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | Hard |
