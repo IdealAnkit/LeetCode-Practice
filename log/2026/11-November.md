@@ -27,3 +27,4 @@
 | 23 Nov | [1352. Product of the Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) | Medium |
 | 24 Nov | [3411. Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | Easy |
 | 25 Nov | [3934. Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | Hard |
+| 26 Nov | [3360. Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | Easy |
