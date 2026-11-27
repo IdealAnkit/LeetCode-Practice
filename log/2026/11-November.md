@@ -28,3 +28,4 @@
 | 24 Nov | [3411. Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | Easy |
 | 25 Nov | [3934. Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | Hard |
 | 26 Nov | [3360. Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | Easy |
+| 27 Nov | [3946. Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | Medium |
