@@ -30,3 +30,4 @@
 | 26 Nov | [3360. Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | Easy |
 | 27 Nov | [3946. Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | Medium |
 | 28 Nov | [3947. Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | Medium |
+| 29 Nov | [2076. Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Hard |
