@@ -9,3 +9,4 @@
 | 5 Dec | [3561. Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium |
 | 6 Dec | [2097. Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | Hard |
 | 7 Dec | [2086. Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| 8 Dec | [2256. Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Medium |
