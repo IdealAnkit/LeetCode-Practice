@@ -29,3 +29,9 @@
 | 25 Dec | [672. Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | Medium |
 | 26 Dec | [3842. Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Easy |
 | 27 Dec | [3894. Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | Easy |
+
+## More submissions
+
+| Day | Submission | Level |
+|---|---|---|
+| 11 Dec | Repeat submission (2 of 2) | |
