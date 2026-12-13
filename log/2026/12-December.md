@@ -14,3 +14,4 @@
 | 10 Dec | [2295. Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | Medium |
 | 11 Dec | [3983. Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | Medium |
 | 12 Dec | [3732. Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| 13 Dec | [1844. Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy |
