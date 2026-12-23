@@ -24,3 +24,4 @@
 | 20 Dec | [2104. Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) | Medium |
 | 21 Dec | [2060. Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | 22 Dec | [3545. Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| 23 Dec | [2262. Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | Hard |
