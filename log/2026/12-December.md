@@ -25,3 +25,4 @@
 | 21 Dec | [2060. Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | 22 Dec | [3545. Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | 23 Dec | [2262. Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | Hard |
+| 24 Dec | [319. Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Medium |
