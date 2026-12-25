@@ -26,3 +26,4 @@
 | 22 Dec | [3545. Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | 23 Dec | [2262. Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | Hard |
 | 24 Dec | [319. Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Medium |
+| 25 Dec | [672. Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | Medium |
