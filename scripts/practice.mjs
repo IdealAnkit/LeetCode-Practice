@@ -1,5 +1,6 @@
 // Saves LeetCode solutions, one commit for each problem.
 //   node scripts/practice.mjs log                 log today's daily question as solved
+//   node scripts/practice.mjs page                refresh the numbers on the front page
 //   node scripts/practice.mjs new                 a file for today
 //   node scripts/practice.mjs new 2026-01-05      a file for one earlier day
 //   node scripts/practice.mjs past                add earlier days one after another, by copying each solution
@@ -158,13 +159,16 @@ function commit(e) {
   return path;
 }
 
-/* Every logged daily question, read back from the month pages. */
-function logged() {
+// On a month page, submissions after the daily question are listed under this heading.
+const more = '## More submissions';
+
+/* Every logged daily question, or every further submission, read back from the month pages. */
+function logged(further = false) {
   const base = join(root, 'log');
   if (!existsSync(base)) return [];
   return readdirSync(base).flatMap((year) => readdirSync(join(base, year)).flatMap((name) => {
     const month = `${year}-${name.slice(0, 2)}`;
-    return readFileSync(join(base, year, name), 'utf8').split(/\r?\n/).filter((l) => /^\| \d/.test(l))
+    return (readFileSync(join(base, year, name), 'utf8').split(more)[further ? 1 : 0] ?? '').split(/\r?\n/).filter((l) => /^\| \d/.test(l))
       .map((row) => ({ date: `${month}-${row.match(/\d+/)[0].padStart(2, '0')}`, level: row.match(/(Easy|Medium|Hard) \|$/)?.[1], row }));
   })).sort((a, b) => a.date.localeCompare(b.date));
 }
@@ -194,7 +198,7 @@ function commitLog([date, slug, number, level, title], at) {
     const row = `| ${+date.slice(8)} ${month.slice(0, 3)} | [${number}. ${title.replace(/[|[\]]/g, '\\$&')}](https://leetcode.com/problems/${slug}/) | ${level} |`;
     const rows = [...logged().filter((e) => e.date.startsWith(date.slice(0, 7))), { date, row }].sort((a, b) => a.date.localeCompare(b.date)).map((e) => e.row);
     mkdirSync(dirname(page), { recursive: true });
-    writeFileSync(page, `# ${month} ${date.slice(0, 4)}\n\n| Solved on | Daily question | Level |\n|---|---|---|\n${rows.join('\n')}\n`);
+    writeFileSync(page, `# ${month} ${date.slice(0, 4)}\n\n| Solved on | Daily question | Level |\n|---|---|---|\n${rows.join('\n')}\n${before[0]?.includes(more) ? `\n${more}${before[0].split(more)[1]}` : ''}`);
     writeFileSync(front, before[1].replace(/\r\n/g, '\n').replace(/(<!-- log:start -->\n)[\s\S]*?(<!-- log:end -->)/, (_, a, b) => a + summary(logged()) + b));
     git(['add', '--', file, 'README.md']);
     const note = date === today() ? [] : ['-m', `Solved on ${nice(date)}, logged on ${nice(today())}.`];
@@ -208,13 +212,16 @@ function commitLog([date, slug, number, level, title], at) {
 }
 
 function summary(entries) {
+  const further = logged(true);
+  const problems = further.filter((e) => e.row.includes('leetcode.com')).length;
+  const extra = further.length ? `\n\nOn ${new Set(further.map((e) => e.date)).size} of those days I submitted more than once: ${problems} more problems and ${further.length - problems} repeat submissions, listed on the month pages.` : '';
   const count = (l) => entries.filter((e) => e.level === l).length;
   const run = entries.reduce((n, e, i) => (i && nextDay(entries[i - 1].date) === e.date ? n + 1 : 1), 0);
   const total = run === entries.length ? `**${run} daily questions in a row**` : `**${entries.length} daily questions**${run > 1 ? `, the last ${run} in a row` : ''}`;
   const pages = new Map();
   for (const e of entries) pages.set(e.date.slice(0, 7), (pages.get(e.date.slice(0, 7)) ?? 0) + 1);
   const links = [...pages].reverse().map(([m, n]) => { const name = months[+m.slice(5) - 1]; return `- [${name} ${m.slice(0, 4)}](log/${m.slice(0, 4)}/${m.slice(5)}-${name}.md) (${n})`; });
-  return `${total}, from ${nice(entries[0].date)} to ${nice(entries.at(-1).date)}: ${count('Easy')} easy, ${count('Medium')} medium, ${count('Hard')} hard.\n\n${links.join('\n')}\n`;
+  return `${total}, from ${nice(entries[0].date)} to ${nice(entries.at(-1).date)}: ${count('Easy')} easy, ${count('Medium')} medium, ${count('Hard')} hard.${extra}\n\n${links.join('\n')}\n`;
 }
 
 /* Logs today's daily question. Running it means "I solved it today". */
@@ -368,6 +375,7 @@ try {
   else if (command === 'new') create(args.filter(Boolean));
   else if (command === 'save') save();
   else if (command === 'past') await past(...args.filter(Boolean));
+  else if (command === 'page') { const front = join(root, 'README.md'); writeFileSync(front, readFileSync(front, 'utf8').replace(/\r\n/g, '\n').replace(/(<!-- log:start -->\n)[\s\S]*?(<!-- log:end -->)/, (_, a, b) => a + summary(logged()) + b)); }
   else console.log('Use "log", "new", "save" or "past".');
 } catch (error) {
   console.log(`Stopped: ${error.stderr || error.message}`);
