@@ -1,8 +1,26 @@
 # LeetCode Practice
 
-I solve LeetCode problems every day, starting with the daily question. This repository keeps my own solutions.
+I solve LeetCode problems every day, starting with the daily question. This repository keeps a log of those questions, and my own solutions.
 
 My profile: [leetcode.com/u/IdealAnkit](https://leetcode.com/u/IdealAnkit/)
+
+## Daily question log
+
+**365 daily questions in a row**, from 28 December 2025 to 27 December 2026: 97 easy, 184 medium, 84 hard.
+
+- [December 2026](log/2026/12-December.md) (27)
+- [November 2026](log/2026/11-November.md) (30)
+- [October 2026](log/2026/10-October.md) (31)
+- [September 2026](log/2026/09-September.md) (30)
+- [August 2026](log/2026/08-August.md) (31)
+- [July 2026](log/2026/07-July.md) (31)
+- [June 2026](log/2026/06-June.md) (30)
+- [May 2026](log/2026/05-May.md) (31)
+- [April 2026](log/2026/04-April.md) (30)
+- [March 2026](log/2026/03-March.md) (31)
+- [February 2026](log/2026/02-February.md) (28)
+- [January 2026](log/2026/01-January.md) (31)
+- [December 2025](log/2025/12-December.md) (4)
 
 ## Solutions
 
@@ -13,6 +31,7 @@ The first solution is on its way.
 ## About the dates
 
 - Each commit is dated on the day I solved the problem on LeetCode.
+- The daily question log up to 27 December 2026 was added on 27 December 2026, after checking every day in my LeetCode calendar. Those commits hold only the question and the day, not my code.
 - I started this repository on 27 December 2026. Solutions from earlier days were added later, and their commit messages give both dates.
 - The time on those earlier commits is always 12:00, because only the day is recorded.
 
