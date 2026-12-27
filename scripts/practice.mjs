@@ -1,4 +1,5 @@
 // Saves LeetCode solutions, one commit for each problem.
+//   node scripts/practice.mjs log                 log today's daily question as solved
 //   node scripts/practice.mjs new                 a file for today
 //   node scripts/practice.mjs new 2026-01-05      a file for one earlier day
 //   node scripts/practice.mjs past                add earlier days one after another, by copying each solution
@@ -20,7 +21,10 @@ const marker = '===== Paste your solution below this line =====';
 const labels = { link: 'Link', level: 'Level', question: 'Question in my own words', idea: 'My idea' };
 const months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 
-const today = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Kolkata' }).format(new Date());
+// LeetCode's day is the UTC day, so a new one starts at 5:30 in the morning in India.
+const now = () => new Date().toISOString().replace(/\.\d+Z$/, 'Z');
+const today = () => now().slice(0, 10);
+const nextDay = (s) => new Date(Date.parse(s) + 864e5).toISOString().slice(0, 10);
 const isDate = (s) => /^\d{4}-\d{2}-\d{2}$/.test(s) && !Number.isNaN(Date.parse(s)) && new Date(s).toISOString().slice(0, 10) === s;
 const nice = (s) => `${+s.slice(8)} ${months[+s.slice(5, 7) - 1]} ${s.slice(0, 4)}`;
 const git = (args, env = {}) => execFileSync('git', args, { cwd: root, encoding: 'utf8', env: { ...process.env, ...env }, stdio: ['ignore', 'pipe', 'pipe'] });
@@ -144,7 +148,7 @@ function commit(e) {
     git(['add', '--', path, 'README.md']);
     // The author date is the day the problem was solved. Git keeps the real saving time as the commit date.
     // Only the day is known for earlier problems, so their time is always 12:00.
-    git(['commit', '-q', ...message.flatMap((m) => ['-m', m]), '--', path, 'README.md'], late ? { GIT_AUTHOR_DATE: `${e.date}T12:00:00+05:30` } : {});
+    git(['commit', '-q', ...message.flatMap((m) => ['-m', m]), '--', path, 'README.md'], { GIT_AUTHOR_DATE: late ? `${e.date}T12:00:00+05:30` : now() });
   } catch (error) {
     try { git(['reset', '-q', '--', path, 'README.md']); } catch { /* nothing was staged */ }
     rmSync(join(root, path), { force: true });
@@ -152,6 +156,110 @@ function commit(e) {
     throw error;
   }
   return path;
+}
+
+/* Every logged daily question, read back from the month pages. */
+function logged() {
+  const base = join(root, 'log');
+  if (!existsSync(base)) return [];
+  return readdirSync(base).flatMap((year) => readdirSync(join(base, year)).flatMap((name) => {
+    const month = `${year}-${name.slice(0, 2)}`;
+    return readFileSync(join(base, year, name), 'utf8').split(/\r?\n/).filter((l) => /^\| \d/.test(l))
+      .map((row) => ({ date: `${month}-${row.match(/\d+/)[0].padStart(2, '0')}`, level: row.match(/(Easy|Medium|Hard) \|$/)?.[1], row }));
+  })).sort((a, b) => a.date.localeCompare(b.date));
+}
+
+/* The public list of daily questions. A new question arrives there before about noon in India. */
+async function download() {
+  const answer = await fetch('https://raw.githubusercontent.com/joric/leetcode/main/daily.csv', { signal: AbortSignal.timeout(20000) });
+  if (!answer.ok) throw new Error(`the list answered ${answer.status}`);
+  const list = (await answer.text()).trim().split(/\r?\n/).slice(1)
+    .map((l) => l.match(/^(\d{4}-\d{2}-\d{2}),([a-z0-9-]+),(\d+),("(?:[^"]|"")+"|[^",]+),(Easy|Medium|Hard),/))
+    .filter((m) => m && isDate(m[1]))
+    .map(([, date, slug, number, title, level]) => [date, slug, number, level, title.replace(/^"|"$/g, '').replaceAll('""', '"').replace(/[\t<>]/g, ' ').trim()]);
+  if (list.length > questions().length) {
+    mkdirSync(lists, { recursive: true });
+    writeFileSync(join(lists, 'daily-questions.tsv'), ['date\tslug\tnumber\tlevel\ttitle', ...list.map((q) => q.join('\t'))].join('\n') + '\n');
+  }
+  return list;
+}
+
+function commitLog([date, slug, number, level, title], at) {
+  const month = months[+date.slice(5, 7) - 1];
+  const file = `log/${date.slice(0, 4)}/${date.slice(5, 7)}-${month}.md`;
+  const page = join(root, file);
+  const front = join(root, 'README.md');
+  const before = [existsSync(page) ? readFileSync(page, 'utf8') : undefined, readFileSync(front, 'utf8')];
+  try {
+    const row = `| ${+date.slice(8)} ${month.slice(0, 3)} | [${number}. ${title.replace(/[|[\]]/g, '\\$&')}](https://leetcode.com/problems/${slug}/) | ${level} |`;
+    const rows = [...logged().filter((e) => e.date.startsWith(date.slice(0, 7))), { date, row }].sort((a, b) => a.date.localeCompare(b.date)).map((e) => e.row);
+    mkdirSync(dirname(page), { recursive: true });
+    writeFileSync(page, `# ${month} ${date.slice(0, 4)}\n\n| Solved on | Daily question | Level |\n|---|---|---|\n${rows.join('\n')}\n`);
+    writeFileSync(front, before[1].replace(/\r\n/g, '\n').replace(/(<!-- log:start -->\n)[\s\S]*?(<!-- log:end -->)/, (_, a, b) => a + summary(logged()) + b));
+    git(['add', '--', file, 'README.md']);
+    const note = date === today() ? [] : ['-m', `Solved on ${nice(date)}, logged on ${nice(today())}.`];
+    git(['commit', '-q', '-m', `Solve ${number}. ${title}`, ...note, '--', file, 'README.md'], { GIT_AUTHOR_DATE: at });
+  } catch (error) {
+    try { git(['reset', '-q', '--', file, 'README.md']); } catch { /* nothing was staged */ }
+    if (before[0] === undefined) rmSync(page, { force: true }); else writeFileSync(page, before[0]);
+    writeFileSync(front, before[1]);
+    throw error;
+  }
+}
+
+function summary(entries) {
+  const count = (l) => entries.filter((e) => e.level === l).length;
+  const run = entries.reduce((n, e, i) => (i && nextDay(entries[i - 1].date) === e.date ? n + 1 : 1), 0);
+  const total = run === entries.length ? `**${run} daily questions in a row**` : `**${entries.length} daily questions**${run > 1 ? `, the last ${run} in a row` : ''}`;
+  const pages = new Map();
+  for (const e of entries) pages.set(e.date.slice(0, 7), (pages.get(e.date.slice(0, 7)) ?? 0) + 1);
+  const links = [...pages].reverse().map(([m, n]) => { const name = months[+m.slice(5) - 1]; return `- [${name} ${m.slice(0, 4)}](log/${m.slice(0, 4)}/${m.slice(5)}-${name}.md) (${n})`; });
+  return `${total}, from ${nice(entries[0].date)} to ${nice(entries.at(-1).date)}: ${count('Easy')} easy, ${count('Medium')} medium, ${count('Hard')} hard.\n\n${links.join('\n')}\n`;
+}
+
+/* Logs today's daily question. Running it means "I solved it today". */
+async function log() {
+  const file = join(lists, 'solved.txt');
+  // Days that are noted but not logged yet: the day, then the moment it was noted, or "no" when it was not solved.
+  const notes = new Map(existsSync(file) ? readFileSync(file, 'utf8').trim().split(/\r?\n/).filter(Boolean).map((l) => l.split(' ')) : []);
+  const keep = () => { mkdirSync(lists, { recursive: true }); writeFileSync(file, [...notes].map((n) => n.join(' ') + '\n').join('')); };
+  const done = new Set(logged().map((e) => e.date));
+  const day = today();
+  if (done.has(day)) console.log(`${nice(day)} is already logged.`);
+  else if (!notes.has(day)) { notes.set(day, now()); keep(); }
+
+  const missed = [];
+  for (let d = nextDay([...done].sort().at(-1) ?? day); d < day; d = nextDay(d)) if (!done.has(d) && !notes.has(d)) missed.push(d);
+  if (missed.length) {
+    const input = createInterface({ input: process.stdin });
+    const answers = input[Symbol.asyncIterator]();
+    for (const d of missed) {
+      process.stdout.write(`You did not log ${nice(d)}. Did you solve that daily question on that day? y or n: `);
+      const { value, done: closed } = await answers.next();
+      if (closed) break;
+      if (/^y/i.test(value.trim())) notes.set(d, `${d}T12:00:00+05:30`);
+      else if (/^n/i.test(value.trim())) notes.set(d, 'no');
+    }
+    input.close();
+    keep();
+  }
+
+  const waiting = [...notes].filter(([d, at]) => at !== 'no' && !done.has(d)).sort();
+  if (waiting.length) {
+    let list = [], offline = false;
+    try { list = await download(); } catch { offline = true; }
+    for (const [d, at] of waiting) {
+      const question = list.find((q) => q[0] === d);
+      if (question) {
+        commitLog(question, at);
+        notes.delete(d);
+        keep();
+        console.log(`Logged: ${nice(d)}, ${question[2]}. ${question[4]} (${question[3]})`);
+      } else if (offline) console.log(`${nice(d)} is noted, but there is no internet. Double-click again later to send it.`);
+      else console.log(`${nice(d)} is noted. Its question is not in the public list yet (it usually arrives before noon), so your next double-click will send it.`);
+    }
+  }
+  send();
 }
 
 /* Pushes every commit that is not on GitHub yet. */
@@ -256,10 +364,11 @@ function save() {
 
 const [command, ...args] = process.argv.slice(2);
 try {
-  if (command === 'new') create(args.filter(Boolean));
+  if (command === 'log') await log();
+  else if (command === 'new') create(args.filter(Boolean));
   else if (command === 'save') save();
   else if (command === 'past') await past(...args.filter(Boolean));
-  else console.log('Use "new", "save" or "past".');
+  else console.log('Use "log", "new", "save" or "past".');
 } catch (error) {
   console.log(`Stopped: ${error.stderr || error.message}`);
   process.exitCode = 1;
