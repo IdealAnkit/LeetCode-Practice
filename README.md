@@ -9,7 +9,7 @@ My profile: [leetcode.com/u/IdealAnkit](https://leetcode.com/u/IdealAnkit/)
 <!-- log:start -->
 **365 daily questions in a row**, from 28 December 2025 to 27 December 2026: 97 easy, 184 medium, 84 hard.
 
-On 44 of those days I submitted more than once: 7 more problems and 53 repeat submissions, listed on the month pages.
+On 53 of those days I submitted more than once: 7 more problems and 62 repeat submissions, listed on the month pages.
 
 - [December 2026](log/2026/12-December.md) (27)
 - [November 2026](log/2026/11-November.md) (30)
@@ -36,7 +36,7 @@ The first solution is on its way.
 
 - Each commit is dated on the day I solved the problem on LeetCode.
 - The daily question log up to 27 December 2026 was added on 27 December 2026, after checking every day in my LeetCode calendar. Those commits hold only the question and the day, not my code.
-- LeetCode also shows how many times I submitted each day. For January to September 2026, every submission after the first has its own commit. A repeat submission is usually another try at the same question.
+- LeetCode also shows how many times I submitted each day. Up to 27 December 2026, every submission after the first has its own commit. A repeat submission is usually another try at the same question.
 - I started this repository on 27 December 2026. Solutions from earlier days were added later, and their commit messages give both dates.
 - The time on those earlier commits is always 12:00, because only the day is recorded.
 - A day here is LeetCode's day, which starts at 5:30 in the morning in India.
