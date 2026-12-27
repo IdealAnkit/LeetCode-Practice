@@ -43,13 +43,16 @@ The first solution is on its way.
 
 ## How it works
 
-| File | What it does |
+The number in a file name means how many days ago I solved the problem.
+
+| File | Day |
 |---|---|
-| `log-today.cmd` | Logs today's daily question after I solve it, and pushes. On a second run it logs another submission |
-| `1-today.cmd` | Makes a file for today's solution |
-| `2-save.cmd` | Checks every finished file, commits each one and pushes |
-| `3-past-days.cmd` | Opens the daily question of each earlier day, and files the solution I copy |
+| `0-today.cmd` | Today |
+| `1-yesterday.cmd` | Yesterday |
+| `2-days-ago.cmd` to `6-days-ago.cmd` | 2 to 6 days ago |
 
-The script is [`scripts/practice.mjs`](scripts/practice.mjs). It needs only Node.js and Git. The dates of the daily questions come from [joric/leetcode](https://github.com/joric/leetcode).
+Each one asks for the LeetCode link, then for my solution. It writes a Markdown file with the name, the link and the code, commits it and pushes it.
 
-Question text belongs to LeetCode, so each file has a link and a short note in my own words instead.
+The script is [`scripts/practice.mjs`](scripts/practice.mjs). It needs only Node.js and Git. The numbers and levels of the daily questions come from [joric/leetcode](https://github.com/joric/leetcode).
+
+Question text belongs to LeetCode, so each file has a link instead.
