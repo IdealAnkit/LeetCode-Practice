@@ -1,5 +1,5 @@
 // Saves LeetCode solutions, one commit for each problem.
-//   node scripts/practice.mjs log                 log today's daily question as solved
+//   node scripts/practice.mjs log                 log today's daily question as solved; run it again to log another submission
 //   node scripts/practice.mjs page                refresh the numbers on the front page
 //   node scripts/practice.mjs new                 a file for today
 //   node scripts/practice.mjs new 2026-01-05      a file for one earlier day
@@ -199,7 +199,7 @@ function commitLog([date, slug, number, level, title], at) {
     const rows = [...logged().filter((e) => e.date.startsWith(date.slice(0, 7))), { date, row }].sort((a, b) => a.date.localeCompare(b.date)).map((e) => e.row);
     mkdirSync(dirname(page), { recursive: true });
     writeFileSync(page, `# ${month} ${date.slice(0, 4)}\n\n| Solved on | Daily question | Level |\n|---|---|---|\n${rows.join('\n')}\n${before[0]?.includes(more) ? `\n${more}${before[0].split(more)[1]}` : ''}`);
-    writeFileSync(front, before[1].replace(/\r\n/g, '\n').replace(/(<!-- log:start -->\n)[\s\S]*?(<!-- log:end -->)/, (_, a, b) => a + summary(logged()) + b));
+    frontPage();
     git(['add', '--', file, 'README.md']);
     const note = date === today() ? [] : ['-m', `Solved on ${nice(date)}, logged on ${nice(today())}.`];
     git(['commit', '-q', '-m', `Solve ${number}. ${title}`, ...note, '--', file, 'README.md'], { GIT_AUTHOR_DATE: at });
@@ -211,10 +211,42 @@ function commitLog([date, slug, number, level, title], at) {
   }
 }
 
+/* Another submission on a day whose daily question is already logged: the same question again, or another problem. */
+function commitMore(date, slug) {
+  const month = months[+date.slice(5, 7) - 1];
+  const file = `log/${date.slice(0, 4)}/${date.slice(5, 7)}-${month}.md`;
+  const page = join(root, file);
+  const front = join(root, 'README.md');
+  const before = [readFileSync(page, 'utf8'), readFileSync(front, 'utf8')];
+  const count = logged(true).filter((e) => e.date === date).length + 2;
+  const [, , number, level = '', title = slug && titleOf(slug)] = questions().find((q) => q[1] === slug) ?? [];
+  const name = `${number ? `${number}. ` : ''}${title}`;
+  const entry = slug ? `[${name.replace(/[|[\]]/g, '\\$&')}](https://leetcode.com/problems/${slug}/)` : `Repeat submission (${count})`;
+  try {
+    const text = before[0].replace(/\r\n/g, '\n');
+    writeFileSync(page, `${text}${text.includes(more) ? '' : `\n${more}\n\n| Day | Submission | Level |\n|---|---|---|\n`}| ${+date.slice(8)} ${month.slice(0, 3)} | ${entry} | ${level} |\n`);
+    frontPage();
+    git(['add', '--', file, 'README.md']);
+    git(['commit', '-q', '-m', slug ? `Solve ${name}` : `Submit again (${count})`, '--', file, 'README.md'], { GIT_AUTHOR_DATE: now() });
+  } catch (error) {
+    try { git(['reset', '-q', '--', file, 'README.md']); } catch { /* nothing was staged */ }
+    writeFileSync(page, before[0]);
+    writeFileSync(front, before[1]);
+    throw error;
+  }
+  return slug ? name : `submission ${count} of the day`;
+}
+
+/* Refreshes the numbers on the front page. */
+function frontPage() {
+  const front = join(root, 'README.md');
+  writeFileSync(front, readFileSync(front, 'utf8').replace(/\r\n/g, '\n').replace(/(<!-- log:start -->\n)[\s\S]*?(<!-- log:end -->)/, (_, a, b) => a + summary(logged()) + b));
+}
+
 function summary(entries) {
   const further = logged(true);
   const problems = further.filter((e) => e.row.includes('leetcode.com')).length;
-  const extra = further.length ? `\n\nOn ${new Set(further.map((e) => e.date)).size} of those days I submitted more than once: ${problems} more problems and ${further.length - problems} repeat submissions, listed on the month pages.` : '';
+  const extra = further.length ? `\n\nOn ${new Set(further.map((e) => e.date)).size} of those days I submitted more than once: ${problems} more ${problems === 1 ? 'problem' : 'problems'} and ${further.length - problems} repeat ${further.length - problems === 1 ? 'submission' : 'submissions'}, listed on the month pages.` : '';
   const count = (l) => entries.filter((e) => e.level === l).length;
   const run = entries.reduce((n, e, i) => (i && nextDay(entries[i - 1].date) === e.date ? n + 1 : 1), 0);
   const total = run === entries.length ? `**${run} daily questions in a row**` : `**${entries.length} daily questions**${run > 1 ? `, the last ${run} in a row` : ''}`;
@@ -232,24 +264,30 @@ async function log() {
   const keep = () => { mkdirSync(lists, { recursive: true }); writeFileSync(file, [...notes].map((n) => n.join(' ') + '\n').join('')); };
   const done = new Set(logged().map((e) => e.date));
   const day = today();
-  if (done.has(day)) console.log(`${nice(day)} is already logged.`);
-  else if (!notes.has(day)) { notes.set(day, now()); keep(); }
+  const input = createInterface({ input: process.stdin });
+  const answers = input[Symbol.asyncIterator]();
+  const ask = async (question) => { process.stdout.write(question); const { value, done: closed } = await answers.next(); if (closed) console.log(); return closed ? undefined : value.trim(); };
+
+  if (done.has(day)) {
+    console.log(`The daily question of ${nice(day)} is already logged.\n`);
+    const answer = await ask('Did you submit again on LeetCode?\n  y       the same question again\n  a link  another problem you solved\n  Enter   no\n> ');
+    const link = answer?.match(/leetcode\.com\/problems\/([a-z0-9-]+)/i)?.[1].toLowerCase();
+    // The link of a problem that is already listed today means the same question again.
+    const slug = [...logged(), ...logged(true)].some((e) => e.date === day && e.row.includes(`/problems/${link}/`)) ? undefined : link;
+    if (link || /^y(es)?$/i.test(answer ?? '')) console.log(`Logged: ${nice(day)}, ${commitMore(day, slug)}`);
+    else console.log(answer && !/^no?$/i.test(answer) ? 'That was not y or a LeetCode link, so nothing was added.' : 'Nothing was added.');
+  } else if (!notes.has(day)) { notes.set(day, now()); keep(); }
 
   const missed = [];
   for (let d = nextDay([...done].sort().at(-1) ?? day); d < day; d = nextDay(d)) if (!done.has(d) && !notes.has(d)) missed.push(d);
-  if (missed.length) {
-    const input = createInterface({ input: process.stdin });
-    const answers = input[Symbol.asyncIterator]();
-    for (const d of missed) {
-      process.stdout.write(`You did not log ${nice(d)}. Did you solve that daily question on that day? y or n: `);
-      const { value, done: closed } = await answers.next();
-      if (closed) break;
-      if (/^y/i.test(value.trim())) notes.set(d, `${d}T12:00:00+05:30`);
-      else if (/^n/i.test(value.trim())) notes.set(d, 'no');
-    }
-    input.close();
-    keep();
+  for (const d of missed) {
+    const answer = await ask(`You did not log ${nice(d)}. Did you solve that daily question on that day? y or n: `);
+    if (answer === undefined) break;
+    if (/^y/i.test(answer)) notes.set(d, `${d}T12:00:00+05:30`);
+    else if (/^n/i.test(answer)) notes.set(d, 'no');
   }
+  if (missed.length) keep();
+  input.close();
 
   const waiting = [...notes].filter(([d, at]) => at !== 'no' && !done.has(d)).sort();
   if (waiting.length) {
@@ -274,7 +312,7 @@ function send() {
   const waiting = +git(['rev-list', '--count', 'origin/main..HEAD']);
   if (waiting) {
     try { git(['push', '-q', 'origin', 'main']); console.log(`\nSent to GitHub: ${waiting} ${waiting === 1 ? 'commit' : 'commits'}.`); }
-    catch (error) { console.log(`\nSaved on this laptop, but not sent to GitHub yet. Check your internet and run 2-save again.\n${error.stderr ?? ''}`); process.exitCode = 1; }
+    catch (error) { console.log(`\nSaved on this laptop, but not sent to GitHub yet. Check your internet and double-click again later.\n${error.stderr ?? ''}`); process.exitCode = 1; }
   }
 }
 
@@ -375,7 +413,7 @@ try {
   else if (command === 'new') create(args.filter(Boolean));
   else if (command === 'save') save();
   else if (command === 'past') await past(...args.filter(Boolean));
-  else if (command === 'page') { const front = join(root, 'README.md'); writeFileSync(front, readFileSync(front, 'utf8').replace(/\r\n/g, '\n').replace(/(<!-- log:start -->\n)[\s\S]*?(<!-- log:end -->)/, (_, a, b) => a + summary(logged()) + b)); }
+  else if (command === 'page') frontPage();
   else console.log('Use "log", "new", "save" or "past".');
 } catch (error) {
   console.log(`Stopped: ${error.stderr || error.message}`);

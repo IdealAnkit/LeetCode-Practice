@@ -36,7 +36,7 @@ The first solution is on its way.
 
 - Each commit is dated on the day I solved the problem on LeetCode.
 - The daily question log up to 27 December 2026 was added on 27 December 2026, after checking every day in my LeetCode calendar. Those commits hold only the question and the day, not my code.
-- LeetCode also shows how many times I submitted each day. Up to 27 December 2026, every submission after the first has its own commit. A repeat submission is usually another try at the same question.
+- LeetCode also shows how many times I submitted each day. Every submission after the first has its own commit. Those up to 27 December 2026 were added later, like the daily log. A repeat submission is usually another try at the same question.
 - I started this repository on 27 December 2026. Solutions from earlier days were added later, and their commit messages give both dates.
 - The time on those earlier commits is always 12:00, because only the day is recorded.
 - A day here is LeetCode's day, which starts at 5:30 in the morning in India.
@@ -45,7 +45,7 @@ The first solution is on its way.
 
 | File | What it does |
 |---|---|
-| `log-today.cmd` | Logs today's daily question after I solve it, and pushes |
+| `log-today.cmd` | Logs today's daily question after I solve it, and pushes. On a second run it logs another submission |
 | `1-today.cmd` | Makes a file for today's solution |
 | `2-save.cmd` | Checks every finished file, commits each one and pushes |
 | `3-past-days.cmd` | Opens the daily question of each earlier day, and files the solution I copy |
