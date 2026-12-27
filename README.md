@@ -22,8 +22,8 @@ The first solution is on its way.
 |---|---|
 | `1-today.cmd` | Makes a file for today's problem |
 | `2-save.cmd` | Checks every finished file, commits each one and pushes |
-| `3-past-month.cmd` | Makes one file for each day of an earlier month |
+| `3-past-days.cmd` | Opens the daily question of each earlier day, and files the solution I copy |
 
-The script is [`scripts/practice.mjs`](scripts/practice.mjs). It needs only Node.js and Git.
+The script is [`scripts/practice.mjs`](scripts/practice.mjs). It needs only Node.js and Git. The dates of the daily questions come from [joric/leetcode](https://github.com/joric/leetcode), kept on my laptop as `lists/daily-questions.tsv`.
 
 Question text belongs to LeetCode, so each file has a link and a short note in my own words instead.

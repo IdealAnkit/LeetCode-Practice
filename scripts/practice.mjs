@@ -1,17 +1,20 @@
 // Saves LeetCode solutions, one commit for each problem.
 //   node scripts/practice.mjs new                 a file for today
 //   node scripts/practice.mjs new 2026-01-05      a file for one earlier day
-//   node scripts/practice.mjs new 2026-01         a file for every day of a month
+//   node scripts/practice.mjs past                add earlier days one after another, by copying each solution
+//   node scripts/practice.mjs past 2026-03-01     the same, starting from that day
 //   node scripts/practice.mjs save                commit and push every finished file
 // Add py, java, js or another ending after "new" for a language other than C++.
 import { execFileSync, spawnSync } from 'node:child_process';
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, extname, join, relative } from 'node:path';
+import { createInterface } from 'node:readline';
 import { fileURLToPath } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const inbox = join(root, 'inbox');
 const solutions = join(root, 'solutions');
+const lists = join(root, 'lists');
 const comment = { cpp: '//', c: '//', java: '//', js: '//', ts: '//', go: '//', py: '#', sql: '--' };
 const marker = '===== Paste your solution below this line =====';
 const labels = { link: 'Link', level: 'Level', question: 'Question in my own words', idea: 'My idea' };
@@ -23,6 +26,12 @@ const nice = (s) => `${+s.slice(8)} ${months[+s.slice(5, 7) - 1]} ${s.slice(0, 4
 const git = (args, env = {}) => execFileSync('git', args, { cwd: root, encoding: 'utf8', env: { ...process.env, ...env }, stdio: ['ignore', 'pipe', 'pipe'] });
 const squash = (code) => code.replace(/\s+/g, '');
 const titleOf = (slug) => slug.split('-').map((w) => (/^(ii|iii|iv|vi|vii|viii|ix)$/.test(w) ? w.toUpperCase() : w[0].toUpperCase() + w.slice(1))).join(' ');
+
+/* Daily questions of earlier days: [date, slug, number, level, title]. The list stays on my laptop. */
+function questions() {
+  const file = join(lists, 'daily-questions.tsv');
+  return existsSync(file) ? readFileSync(file, 'utf8').trim().split(/\r?\n/).slice(1).map((l) => l.split('\t')) : [];
+}
 
 /* Every saved solution, read back from its file. */
 function saved() {
@@ -47,25 +56,16 @@ function saved() {
 function create(args) {
   const ext = args.find((a) => comment[a]) ?? 'cpp';
   const when = args.find((a) => !comment[a]) ?? today();
-  let days;
-  if (isDate(when)) days = [when];
-  else if (/^\d{4}-(0[1-9]|1[0-2])$/.test(when)) {
-    const last = new Date(Date.UTC(+when.slice(0, 4), +when.slice(5), 0)).getUTCDate();
-    const done = new Set(saved().map((s) => s.date));
-    days = Array.from({ length: last }, (_, i) => `${when}-${String(i + 1).padStart(2, '0')}`).filter((d) => d <= today() && !done.has(d));
-  } else throw new Error(`"${when}" is not a day like 2026-01-05 or a month like 2026-01.`);
-  if (days.some((d) => d > today())) throw new Error(`${when} is in the future.`);
+  if (!isDate(when)) throw new Error(`"${when}" is not a day like 2026-01-05.`);
+  if (when > today()) throw new Error(`${when} is in the future.`);
 
   mkdirSync(inbox, { recursive: true });
   const c = comment[ext];
-  const blank = [...Object.values(labels).map((l) => `${c} ${l}:`), `${c} ${marker}`, '', ''].join('\n');
-  const files = days.map((d) => join(inbox, `${d}.${ext}`));
-  const fresh = files.filter((f) => !existsSync(f));
-  for (const f of fresh) writeFileSync(f, blank);
-  if (!files.length) return console.log(`Every day of ${when} is already saved.`);
-  console.log(files.length === 1 ? `Ready: inbox/${days[0]}.${ext}` : `Ready: ${files.length} files in the inbox folder, one for each day of ${when}.`);
+  const file = join(inbox, `${when}.${ext}`);
+  if (!existsSync(file)) writeFileSync(file, [...Object.values(labels).map((l) => `${c} ${l}:`), `${c} ${marker}`, '', ''].join('\n'));
+  console.log(`Ready: inbox/${when}.${ext}`);
   console.log('Fill in the link, paste your solution under the line, press Ctrl + S, then run 2-save.');
-  if (!process.env.PRACTICE_NO_OPEN) open(files.length === 1 ? files : [inbox, files[0]]);
+  if (!process.env.PRACTICE_TEST) open([file]);
 }
 
 function open(paths) {
@@ -106,7 +106,8 @@ function read(name, known) {
   if (daily && daily !== date) return { problem: `this link is the daily question of ${nice(daily)}, but the file says ${nice(date)}. If you really solved it on ${nice(date)}, delete everything after the ? in the link` };
   const same = known.find((k) => k.slug === slug && k.date === date) ?? known.find((k) => k.code === squash(code));
   if (same) return { problem: `this solution is already saved in ${same.path}` };
-  return { date, ext, slug, title: titleOf(slug), level, daily: Boolean(daily), question: field.question, idea: field.idea, body: code, code: squash(code) };
+  const [, , , listLevel = '', title = titleOf(slug)] = questions().find((q) => q[1] === slug) ?? [];
+  return { date, ext, slug, title, level: level || listLevel, daily: Boolean(daily), question: field.question, idea: field.idea, body: code, code: squash(code) };
 }
 
 function readme(list) {
@@ -153,6 +154,85 @@ function commit(e) {
   return path;
 }
 
+/* Pushes every commit that is not on GitHub yet. */
+function send() {
+  const waiting = +git(['rev-list', '--count', 'origin/main..HEAD']);
+  if (waiting) {
+    try { git(['push', '-q', 'origin', 'main']); console.log(`\nSent to GitHub: ${waiting} ${waiting === 1 ? 'commit' : 'commits'}.`); }
+    catch (error) { console.log(`\nSaved on this laptop, but not sent to GitHub yet. Check your internet and run 2-save again.\n${error.stderr ?? ''}`); process.exitCode = 1; }
+  }
+}
+
+/* Goes through earlier days. I open each solution and copy it myself; this only opens the page and files the code. */
+async function past(start = '2026-01-01') {
+  if (!isDate(start)) throw new Error(`"${start}" is not a day like 2026-01-05.`);
+  const skipFile = join(lists, 'skipped.txt');
+  if (!questions().length) throw new Error('lists/daily-questions.tsv is missing.');
+  const skipped = new Set(existsSync(skipFile) ? readFileSync(skipFile, 'utf8').split(/\s+/) : []);
+  const have = new Set(saved().map((s) => `${s.date} ${s.slug}`));
+  const known = new Set(saved().map((s) => s.slug));
+  const queue = questions()
+    .filter(([date, slug]) => date >= start && date < today() && /^[a-z0-9-]+$/.test(slug) && !have.has(`${date} ${slug}`) && !known.has(slug) && !skipped.has(date));
+
+  console.log(`${queue.length} earlier days left from ${nice(start)}.\n\nFor each day:\n  1. Open your accepted solution on the page that opens, and check its date.\n  2. Copy the code.\n  3. Come back here and press Enter.\n\nOther answers:\n  2026-01-06   you solved it on that day instead\n  s            skip this day\n  q            stop and send everything to GitHub\n`);
+  const input = createInterface({ input: process.stdin });
+  const answers = input[Symbol.asyncIterator]();
+  let done = 0, last = '';
+  outer: for (const [i, [date, slug, number, level, title]] of queue.entries()) {
+    console.log(`\n[${i + 1} of ${queue.length}]  ${nice(date)}:  ${number}. ${title} (${level})`);
+    if (!process.env.PRACTICE_TEST) browse(`https://leetcode.com/problems/${slug}/submissions/`);
+    while (true) {
+      process.stdout.write('Copied your code? Enter = save, or a date, s, q: ');
+      const { value, done: closed } = await answers.next();
+      const answer = (value ?? 'q').trim().toLowerCase();
+      if (closed || answer === 'q') break outer;
+      if (answer === 's') { mkdirSync(lists, { recursive: true }); writeFileSync(skipFile, [...skipped.add(date)].filter(Boolean).join('\n') + '\n'); break; }
+      if (answer && !isDate(answer)) { console.log('  Please press Enter, or type a date like 2026-01-06, s or q.'); continue; }
+      const solvedOn = answer || date;
+      if (solvedOn > today()) { console.log('  That day is in the future.'); continue; }
+      const body = clipboard();
+      const ext = language(body);
+      if (!ext) { console.log('  The copied text does not look like a solution. Copy the code and press Enter again.'); continue; }
+      if (squash(body) === last) { console.log('  This is still the code from the last question. Copy the new one and press Enter again.'); continue; }
+      const same = saved().find((k) => k.code === squash(body));
+      if (same) { console.log(`  This code is already saved in ${same.path}. Copy the right one and press Enter again.`); continue; }
+      commit({ date: solvedOn, ext, slug, title, level, daily: solvedOn === date, body, code: squash(body) });
+      last = squash(body);
+      done++;
+      console.log(`  Saved ${body.split('\n').length} lines of ${ext} for ${nice(solvedOn)}.`);
+      break;
+    }
+  }
+  input.close();
+  console.log(`\n\n${done} ${done === 1 ? 'solution' : 'solutions'} added this time.`);
+  send();
+}
+
+function browse(url) {
+  if (process.platform === 'win32') spawnSync('rundll32', ['url.dll,FileProtocolHandler', url], { stdio: 'ignore' });
+  else spawnSync(process.platform === 'darwin' ? 'open' : 'xdg-open', [url], { stdio: 'ignore' });
+}
+
+/* The clipboard is read only when Enter is pressed. */
+function clipboard() {
+  const text = process.env.PRACTICE_TEST
+    ? readFileSync(process.env.PRACTICE_TEST, 'utf8')
+    : execFileSync('powershell', ['-NoProfile', '-Command', '[Console]::OutputEncoding = [Text.Encoding]::UTF8; Get-Clipboard -Raw'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] });
+  return text.replace(/^\uFEFF/, '').replace(/\r\n/g, '\n').trim();
+}
+
+/* The language of a pasted LeetCode solution, or nothing when it is not code. */
+function language(code) {
+  if (squash(code).length < 15) return undefined;
+  if (/^class \w+(\(.*\))?:|^\s*def \w+\(/m.test(code)) return 'py';
+  if (/\bpublic\s*:|#include|\bvector<|\w::\w/.test(code)) return 'cpp';
+  if (/^\s*(public\s+)?class \w+[\s\S]*\bpublic\s+[\w<>[\], ]+\(/m.test(code)) return 'java';
+  if (/^(var|let|const) \w+ = (async )?(function|\()|^function \w+\(/m.test(code)) return 'js';
+  if (/^\s*(select|with|delete|update)\b[\s\S]*\b(from|set)\b/i.test(code)) return 'sql';
+  if (/^\s*class \w+[\s\S]*\{[\s\S]*\}/m.test(code)) return 'cpp';
+  return undefined;
+}
+
 function save() {
   const names = existsSync(inbox) ? readdirSync(inbox).filter((n) => !n.startsWith('.')).sort() : [];
   let done = 0, empty = 0;
@@ -170,11 +250,7 @@ function save() {
   if (empty) console.log(`\n${empty} ${empty === 1 ? 'file is' : 'files are'} still empty, so nothing was saved for ${empty === 1 ? 'it' : 'them'}.`);
   if (!names.length) console.log('Nothing to save. Run 1-today first.');
 
-  const waiting = +git(['rev-list', '--count', 'origin/main..HEAD']);
-  if (waiting) {
-    try { git(['push', '-q', 'origin', 'main']); console.log(`\nSent to GitHub: ${waiting} ${waiting === 1 ? 'commit' : 'commits'}.`); }
-    catch (error) { console.log(`\nSaved on this laptop, but not sent to GitHub yet. Check your internet and run 2-save again.\n${error.stderr ?? ''}`); process.exitCode = 1; }
-  }
+  send();
   if (problems.length) process.exitCode = 1;
 }
 
@@ -182,7 +258,8 @@ const [command, ...args] = process.argv.slice(2);
 try {
   if (command === 'new') create(args.filter(Boolean));
   else if (command === 'save') save();
-  else console.log('Use "new" or "save".');
+  else if (command === 'past') await past(...args.filter(Boolean));
+  else console.log('Use "new", "save" or "past".');
 } catch (error) {
   console.log(`Stopped: ${error.stderr || error.message}`);
   process.exitCode = 1;
