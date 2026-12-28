@@ -29,6 +29,7 @@
 | 25 Dec | [672. Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | Medium |
 | 26 Dec | [3842. Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Easy |
 | 27 Dec | [3894. Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | Easy |
+| 28 Dec | [3964. Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Medium |
 
 ## More submissions
 

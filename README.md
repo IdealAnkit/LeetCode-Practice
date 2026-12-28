@@ -7,11 +7,11 @@ My profile: [leetcode.com/u/IdealAnkit](https://leetcode.com/u/IdealAnkit/)
 ## Daily question log
 
 <!-- log:start -->
-**365 daily questions in a row**, from 28 December 2025 to 27 December 2026: 97 easy, 184 medium, 84 hard.
+**366 daily questions in a row**, from 28 December 2025 to 28 December 2026: 97 easy, 185 medium, 84 hard.
 
 On 53 of those days I submitted more than once: 7 more problems and 62 repeat submissions, listed on the month pages.
 
-- [December 2026](log/2026/12-December.md) (27)
+- [December 2026](log/2026/12-December.md) (28)
 - [November 2026](log/2026/11-November.md) (30)
 - [October 2026](log/2026/10-October.md) (31)
 - [September 2026](log/2026/09-September.md) (30)
@@ -29,7 +29,14 @@ On 53 of those days I submitted more than once: 7 more problems and 62 repeat su
 ## Solutions
 
 <!-- list:start -->
-The first solution is on its way.
+<details open>
+<summary><b>December 2026</b> (1)</summary>
+
+| Solved on | Solution | Level |
+|---|---|---|
+| 28 Dec | [3964. Minimum Lights to Illuminate a Road](solutions/2026/12-December/28-minimum-lights-to-illuminate-a-road.md) | Medium |
+
+</details>
 <!-- list:end -->
 
 ## About the dates
