@@ -30,6 +30,7 @@
 | 26 Dec | [3842. Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Easy |
 | 27 Dec | [3894. Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | Easy |
 | 28 Dec | [3964. Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Medium |
+| 29 Dec | [3530. Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 
 ## More submissions
 
