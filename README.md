@@ -7,10 +7,11 @@ My profile: [leetcode.com/u/IdealAnkit](https://leetcode.com/u/IdealAnkit/)
 ## Daily question log
 
 <!-- log:start -->
-**369 daily questions in a row**, from 28 December 2025 to 31 December 2026: 99 easy, 185 medium, 85 hard.
+**370 daily questions in a row**, from 28 December 2025 to 1 January 2027: 100 easy, 185 medium, 85 hard.
 
 On 53 of those days I submitted more than once: 7 more problems and 62 repeat submissions, listed on the month pages.
 
+- [January 2027](log/2027/01-January.md) (1)
 - [December 2026](log/2026/12-December.md) (31)
 - [November 2026](log/2026/11-November.md) (30)
 - [October 2026](log/2026/10-October.md) (31)
@@ -30,6 +31,15 @@ On 53 of those days I submitted more than once: 7 more problems and 62 repeat su
 
 <!-- list:start -->
 <details open>
+<summary><b>January 2027</b> (1)</summary>
+
+| Solved on | Solution | Level |
+|---|---|---|
+| 1 Jan | [278. First Bad Version](solutions/2027/01-January/01-first-bad-version.md) | Easy |
+
+</details>
+
+<details>
 <summary><b>December 2026</b> (4)</summary>
 
 | Solved on | Solution | Level |
