@@ -7,11 +7,11 @@ My profile: [leetcode.com/u/IdealAnkit](https://leetcode.com/u/IdealAnkit/)
 ## Daily question log
 
 <!-- log:start -->
-**370 daily questions in a row**, from 28 December 2025 to 1 January 2027: 100 easy, 185 medium, 85 hard.
+**371 daily questions in a row**, from 28 December 2025 to 2 January 2027: 101 easy, 185 medium, 85 hard.
 
 On 53 of those days I submitted more than once: 7 more problems and 62 repeat submissions, listed on the month pages.
 
-- [January 2027](log/2027/01-January.md) (1)
+- [January 2027](log/2027/01-January.md) (2)
 - [December 2026](log/2026/12-December.md) (31)
 - [November 2026](log/2026/11-November.md) (30)
 - [October 2026](log/2026/10-October.md) (31)
@@ -31,10 +31,11 @@ On 53 of those days I submitted more than once: 7 more problems and 62 repeat su
 
 <!-- list:start -->
 <details open>
-<summary><b>January 2027</b> (1)</summary>
+<summary><b>January 2027</b> (2)</summary>
 
 | Solved on | Solution | Level |
 |---|---|---|
+| 2 Jan | [1796. Second Largest Digit in a String](solutions/2027/01-January/02-second-largest-digit-in-a-string.md) | Easy |
 | 1 Jan | [278. First Bad Version](solutions/2027/01-January/01-first-bad-version.md) | Easy |
 
 </details>
